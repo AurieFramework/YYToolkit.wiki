@@ -4,7 +4,7 @@ Well let me show you around!
 
 But before we start, let's first compare the industry standard, [UndertaleModTool](https://github.com/krzys-h/UndertaleModTool), with plugins and scripts.
 
-| Action          | UndertaleModTool                       | UndertaleModTool scripts | YYToolkit Plugins                      | YYToolkit Scripts  |
+| Action           | UndertaleModTool                       | UndertaleModTool scripts | YYToolkit Plugins                      | YYToolkit Scripts  |
 |:-:|:-:|:-:|:-:|:-:|
 | Language        | GML                                    | EDIT HERE                | C++                                    | Lua                |
 | Code Editing    | VM only, requires modding the data.win | EDIT HERE                | VM + YYC, without editing game files   | Same as plugins    |
