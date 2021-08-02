@@ -13,4 +13,4 @@ But before we start, let's first compare the industry standard, [UndertaleModToo
 | Version Support | Bytecode 13 to 17                      | EDIT HERE                | Whatever you make it support! :D       | GMS 1.4 - GMS 2.3  |
 | Variable Editing| Yes                                    | EDIT HERE                | Yes, but can't edit default values     | Limited to numbers |
 | Room Editing    | Yes, "although clunky as hell"         | EDIT HERE                | Yes, if you understand YYG structures  | Not supported      |
-| Room for mods   | Can only mod the data.win              | EDIT HERE                | Can do anything you create support for | Very limited       |
+| Room for mods   | Can only mod the data.win              | EDIT HERE                | Can "only" mod the runner              | Very limited       |
