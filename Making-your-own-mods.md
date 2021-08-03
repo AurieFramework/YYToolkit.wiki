@@ -17,4 +17,4 @@ But before we start, let's first compare the industry standard, [UndertaleModToo
 | Variable Editing      | Yes, VM only                               | Yes, VM + YYC (can edit directly in 2.3+)    | Limited to numbers |
 | Code Exports          | Yes, VM only                               | Not supported               | Not supported      |
 | GMS 2.3+ new features | Scripts can also edit new GMS 2.3 features | Yes, VM + YYC                    | Partially (use Lua alternatives) |
-| Room for mods         | Can mod the data.win and audiogroup files  | Can do anything you create support for | Very limited | 
+| Room for mods         | Can mod the data.win and audiogroup files  | Can do anything you create support for | Limited by the API | 
