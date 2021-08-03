@@ -4,13 +4,17 @@ Well let me show you around!
 
 But before we start, let's first compare the industry standard, [UndertaleModTool](https://github.com/krzys-h/UndertaleModTool), with plugins and scripts.
 
-| Action           | UndertaleModTool                       | UndertaleModTool scripts | YYToolkit Plugins                    | YYToolkit Scripts|
-|:-:|:-:|:-:|:-:|:-:|
-| Language        | GML                                    | EDIT HERE                | C++                                   | Lua               |
-| Code Editing    | VM only, requires modding the data.win | EDIT HERE                | VM + YYC, without editing game files  | Same as plugins   |
-| Sprite Editing  | Yes, VM + YYC                          | EDIT HERE                | Not supported (yet)                   | Not supported     |
-| Code Exports    | Yes, VM only                           | EDIT HERE                | Not a planned feature                 | Not supported     |
-| Version Support | Bytecode 13 to 17                      | EDIT HERE                | Whatever you make it support! :D      | GMS 1.4 - GMS 2.3 |
-| Variable Editing| Yes                                    | EDIT HERE                | Yes, but can't edit default values    | Limited to numbers|
-| Room Editing    | Yes, "although clunky as hell"         | EDIT HERE                | Yes, if you understand YYG structures  | Not supported    |
-| Room for mods   | Can only mod the data.win              | EDIT HERE                | Can "only" mod the runner              | Very limited     |
+| Action                | UndertaleModTool + UMT Scripts             | YYToolkit Plugins                      | YYToolkit Scripts  |
+|:-:|:-:|:-:|:-:|
+| Version Support       | Bytecode 13 to 17                          | Whatever you make it support! :D       | GMS 1.4 - GMS 2.3  |
+| Language              | GML for game code, C# for scripting        | C++                                    | Lua                |
+| Code Editing          | VM only, requires modding the data.win     | VM + YYC, without editing game files   | Same as plugins    |
+| Graphics Editing      | Yes, VM + YYC                              | Not supported (yet)                    | Not supported      |
+| Sound Editing         | Yes, VM + YYC                              | EDIT HERE                              | EDIT HERE          |
+| Room Editing          | Yes, VM + YYC, although clunky in GUI      | Yes, if you understand YYG structures  | Not supported      |
+| Shader Editing        | Yes, VM + YYC                              | EDIT HERE                              | EDIT HERE          |
+| Extensions Editing    | Yes, VM for sure, probably also for YYC    | EDIT HERE                              | EDIT HERE          |
+| Variable Editing      | Yes, VM only                               | Yes, but can't edit default values     | Limited to numbers |
+| Code Exports          | Yes, VM only                               | Not a planned feature                  | Not supported      |
+| GMS 2.3+ new features | Scripts can also edit new GMS 2.3 features | EDIT HERE                              | EDIT HERE          |
+| Room for mods         | Can mod the data.win and audiogroup files  | Can do anything you create support for | Very limited       | 
