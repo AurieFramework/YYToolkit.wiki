@@ -4,17 +4,35 @@ Well let me show you around!
 
 But before we start, let's first compare the industry standard, [UndertaleModTool](https://github.com/krzys-h/UndertaleModTool), with plugins and scripts.
 
-| Action                | UndertaleModTool + UMT Scripts             | YYToolkit Plugins                      | YYToolkit Scripts  |
+| Action                | UndertaleModTool + UMT Scripts             | YYToolkit Plugins*                         | YYToolkit Scripts  |
 |:-:|:-:|:-:|:-:|
-| Version Support       | Bytecode 13 to 17                          | Whatever you make it support! :D       | GMS 1.4 - GMS 2.3  |
-| Language              | GML for game code, C# for scripting        | C++                                    | Lua                |
-| Code Editing          | VM only, requires modding the data.win     | VM + YYC, without editing game files   | Same as plugins    |
-| Graphics Editing      | Yes, VM + YYC                              | Not supported                   | Not supported      |
-| Sound Editing         | Yes, VM + YYC                              | Not supported                             | Not supported         |
-| Room Editing          | Yes, VM + YYC, although clunky in GUI      | Yes, if you understand YYG structures  | Not supported      |
-| Shader Editing        | Yes, VM + YYC                              | Not supported                             | Not supported          |
-| Extensions Editing    | Yes, VM for sure, probably also for YYC    | Not supported                              | Not supported          |
-| Variable Editing      | Yes, VM only                               | Yes, VM + YYC (can edit directly in 2.3+)    | Limited to numbers |
-| Code Exports          | Yes, VM only                               | Not supported               | Not supported      |
-| GMS 2.3+ new features | Scripts can also edit new GMS 2.3 features | Yes, VM + YYC                    | Partially (use Lua alternatives) |
-| Room for mods         | Can mod the data.win and audiogroup files  | Can do anything you create support for | Limited by the API | 
+| Version Support       | Bytecode 13 to 17                          | GMS 1.4 - GMS 2.3.x                        | Same as plugins    |
+| Language              | GML for game code, C# for scripting        | C++                                        | Lua                |
+| Code Editing          | VM only, requires modding the data.win     | VM + YYC, without editing game files       | Limited by the API |
+| Graphics Editing      | Yes, VM + YYC                              | Not supported                              | Not supported      |
+| Sound Editing         | Yes, VM + YYC                              | Not supported                              | Not supported      |
+| Room Editing          | Yes, VM + YYC, clunky in GUI               | Yes, VM + YYC                              | Not supported      |
+| Shader Editing        | Yes, VM + YYC                              | Not supported                              | Not supported      |
+| Extensions Editing    | Yes, VM for sure, probably also for YYC    | Not supported                              | Not supported      |
+| Variable Editing      | Yes, VM only                               | Yes, VM + YYC (can edit directly in 2.3+)  | Limited to numbers |
+| Code Exports          | Yes, VM only                               | Not supported                              | Not supported      |
+| Support for GMS 2.3+  | Most things are reserved for scripts       | Yes, provided you use up-to-date objects   | Limited by the API |
+| Modding Potential     | Can mod the data.win and audiogroup files  | The possibilities are virtually endless    | Limited by the API | 
+| Platform Support      | Windows only because of WPF                | Windows only because of a few WinAPI calls | N/A                |
+
+### \* Please note that YYToolkit Plugins only mention official, already included support.
+### \* Due to their nature, you *can* edit anything both in and outside the scope of the runner.
+
+***
+# Table of Contents - Plugins
+
+- [1.0 - An introduction into plugins](https://example.com/)
+  - [1.1 - Writing your first plugin](https://example.com/)
+  - [1.2 - Plugin objects and you](https://example.com/)
+  - [1.3 - Plugin unloading and why you should care](https://example.com/)
+  - [1.4 - Interacting with the API](https://example.com/)
+  - [1.5 - Plugins as game mods](https://example.com/)
+- [2.0 - Advanced plugin usage](https://example.com/)
+  - [2.1 - Using callbacks](https://example.com/)
+  - [2.2 - Your new best friend, ``GetAPIVars()``](https://example.com/)
+  - [2.3 - Calling non-exposed functions](https://example.com/)
