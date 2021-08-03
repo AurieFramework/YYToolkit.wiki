@@ -9,12 +9,12 @@ But before we start, let's first compare the industry standard, [UndertaleModToo
 | Version Support       | Bytecode 13 to 17                          | Whatever you make it support! :D       | GMS 1.4 - GMS 2.3  |
 | Language              | GML for game code, C# for scripting        | C++                                    | Lua                |
 | Code Editing          | VM only, requires modding the data.win     | VM + YYC, without editing game files   | Same as plugins    |
-| Graphics Editing      | Yes, VM + YYC                              | Not supported (yet)                    | Not supported      |
-| Sound Editing         | Yes, VM + YYC                              | EDIT HERE                              | EDIT HERE          |
+| Graphics Editing      | Yes, VM + YYC                              | Not supported                   | Not supported      |
+| Sound Editing         | Yes, VM + YYC                              | Not supported                             | Not supported         |
 | Room Editing          | Yes, VM + YYC, although clunky in GUI      | Yes, if you understand YYG structures  | Not supported      |
-| Shader Editing        | Yes, VM + YYC                              | EDIT HERE                              | EDIT HERE          |
-| Extensions Editing    | Yes, VM for sure, probably also for YYC    | EDIT HERE                              | EDIT HERE          |
-| Variable Editing      | Yes, VM only                               | Yes, but can't edit default values     | Limited to numbers |
-| Code Exports          | Yes, VM only                               | Not a planned feature                  | Not supported      |
-| GMS 2.3+ new features | Scripts can also edit new GMS 2.3 features | EDIT HERE                              | EDIT HERE          |
-| Room for mods         | Can mod the data.win and audiogroup files  | Can do anything you create support for | Very limited       | 
+| Shader Editing        | Yes, VM + YYC                              | Not supported                             | Not supported          |
+| Extensions Editing    | Yes, VM for sure, probably also for YYC    | Not supported                              | Not supported          |
+| Variable Editing      | Yes, VM only                               | Yes, VM + YYC (can edit directly in 2.3+)    | Limited to numbers |
+| Code Exports          | Yes, VM only                               | Not supported               | Not supported      |
+| GMS 2.3+ new features | Scripts can also edit new GMS 2.3 features | Yes, VM + YYC                    | Partially (use Lua alternatives) |
+| Room for mods         | Can mod the data.win and audiogroup files  | Can do anything you create support for | Very limited | 
