@@ -14,11 +14,11 @@ But before we start, let's first compare the industry standard, [UndertaleModToo
 | Room Editing          | Yes, VM + YYC, clunky in GUI               | Yes, VM + YYC                              | Not supported      |
 | Shader Editing        | Yes, VM + YYC                              | Not supported                              | Not supported      |
 | Extensions Editing    | Yes, VM for sure, probably also for YYC    | Not supported                              | Not supported      |
-| Variable Editing      | Yes, VM only                               | Yes, VM + YYC (can edit directly in 2.3+)  | Limited to numbers |
+| Variable Editing      | Yes, VM only                               | Yes, VM + YYC                              | Limited to numbers |
 | Code Exports          | Yes, VM only                               | Not supported                              | Not supported      |
-| Support for GMS 2.3+  | Most things are reserved for scripts       | Yes, provided you use up-to-date objects   | Limited by the API |
+| Support for GMS 2.3+  | Most things are reserved for scripts       | Yes, with up-to-date structs               | Limited by the API |
 | Modding Potential     | Can mod the data.win and audiogroup files  | The possibilities are virtually endless    | Limited by the API | 
-| Platform Support      | Windows only because of WPF                | Windows only because of a few WinAPI calls | N/A                |
+| Platform Support      | Windows only because of WPF                | Windows only because of WinAPI             | N/A                |
 
 ### \* Please note that YYToolkit Plugins only mention official, already included support.
 ### \* Due to their nature, you *can* edit anything both in and outside the scope of the runner.
