@@ -25,14 +25,10 @@ But before we start, let's first compare the industry standard, [UndertaleModToo
 
 ***
 # Table of Contents - Plugins
+- Tip: Read them in the order they're listed! It makes learning them feel more natural and easier.
 
-- [1.0 - An introduction into plugins](https://example.com/)
-  - [1.1 - Writing your first plugin](https://example.com/)
-  - [1.2 - Plugin objects and you](https://example.com/)
-  - [1.3 - Plugin unloading and why you should care](https://example.com/)
-  - [1.4 - Interacting with the API](https://example.com/)
-  - [1.5 - Plugins as game mods](https://example.com/)
-- [2.0 - Advanced plugin usage](https://example.com/)
-  - [2.1 - Using callbacks](https://example.com/)
-  - [2.2 - Your new best friend, ``GetAPIVars()``](https://example.com/)
-  - [2.3 - Calling non-exposed functions](https://example.com/)
+[An introduction into plugins](https://github.com/Archie-osu/YYToolkit/wiki/An-introduction-into-plugins)
+[The PluginEntry routine](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry()-routine)
+The PluginUnload routine (to be added)
+Calling the Core API (to be added)
+[Handling events](https://github.com/Archie-osu/YYToolkit/wiki/Handling-events)
