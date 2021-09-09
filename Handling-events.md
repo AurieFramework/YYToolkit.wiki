@@ -95,6 +95,8 @@ void Cancel(
     const _ReturnValue& Value // The value that should be returned by the game function
 );
 ```
+- **WARNING: This function is only available on SDK version 0.0.4 or newer!**
+
 This function cancels the event by dismissing the call (the original function is never reached, unless explicitly called with `Function()`).
 - Warning: Calling `Call()` after cancelling the event may affect the return value. Using `Function()` is thus recommended here.
 
