@@ -1,4 +1,3 @@
-# Article 1.0 - An introduction into plugins
 ## A little prelude
 Plugins are self-contained programs, programmed in C++. Thus, many C++ concepts apply. 
 
