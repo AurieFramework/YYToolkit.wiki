@@ -21,5 +21,5 @@ Setting up an example project is pretty easy, so here's a step-by-step guide to 
 1) Set up a simple DLL project with Visual Studio (the integrated preset should do, assuming you disable precompiled headers)
 2) Copy the SDK folder from the YYToolkit source code into your project
 3) Define `YYSDK_PLUGIN` before `#include`-ing the SDK header
-4) Define the [`PluginEntry()`](https://example.com) routine
+4) Define the [`PluginEntry()`](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry()-routine) routine
 5) Compile in x86, run with YYToolkit
