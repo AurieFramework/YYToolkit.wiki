@@ -1,6 +1,11 @@
 Events are a substantial part of making plugins, as they allow you to run code in-sync with the game.
 
-All events (including custom ones) are handled by a plugin's event handler, the prototype of which can be seen below.
+All events (including custom ones) are handled by a plugin's event handler, the prototype of which can be seen below.)
+
+A plugin may register it's event handler routine by setting the `PluginHandler` pointer inside it's plugin object.
+
+This should (but doesn't have to) be done in PluginEntry.
+
 ## Syntax
 ```cpp
 YYTKStatus EventHandler(
