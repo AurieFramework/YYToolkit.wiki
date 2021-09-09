@@ -2,7 +2,7 @@ The PluginEntry routine is called exactly once when a plugin is loaded.
 
 The core module of YYToolkit waits until all plugins are loaded before execution continues, and only then initializes the hooks.
 
-Thus, one should avoid calling functions like MessageBoxA
+Thus, one should avoid calling functions like MessageBoxA, because it makes the tool wait until it's clicked off.
 ## Example
 ```cpp
 DllExport YYTKStatus PluginEntry(
