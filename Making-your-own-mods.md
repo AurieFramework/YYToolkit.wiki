@@ -27,8 +27,8 @@ But before we start, let's first compare the industry standard, [UndertaleModToo
 # Table of Contents - Plugins
 - Tip: Read them in the order they're listed! It makes learning them feel more natural and easier.
 
-[An introduction into plugins](https://github.com/Archie-osu/YYToolkit/wiki/An-introduction-into-plugins)
-[The PluginEntry routine](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry()-routine)
-The PluginUnload routine (to be added)
-Calling the Core API (to be added)
-[Handling events](https://github.com/Archie-osu/YYToolkit/wiki/Handling-events)
+- [An introduction into plugins](https://github.com/Archie-osu/YYToolkit/wiki/An-introduction-into-plugins)
+- [The PluginEntry routine](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry()-routine)
+- The PluginUnload routine (to be added)
+- Calling the Core API (to be added)
+- [Handling events](https://github.com/Archie-osu/YYToolkit/wiki/Handling-events)
