@@ -8,12 +8,9 @@ Of course, as with C++ itself, you won't become an expert overnight, but with a 
 ## What are plugins, and why should I care?
 Of course, your time is very valuable, and I wouldn't like to waste it with useless information.
 
-To elaborate on the simple definition in the previous section: Plugins can be many things.
+Plugins interact with the game through various callbacks, and change game behavior by hooking functions or using the YYTK API.
 
-They can be:
-  - Self-contained game mods
-  - APIs that other mods use
-  - Anything else!
+The list of the YYTK API functions is in construction, so expect a link here in the future.
 
 ## Setting up the project
 
