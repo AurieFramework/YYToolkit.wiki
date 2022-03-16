@@ -8,7 +8,7 @@ bool GetGlobalInstance(
 ```
 
 ## Parameters
-_outInstance_
+#### outInstance
 
 A reference to a ``CInstance`` pointer, to which the pointer to the global namespace will be written.
 
