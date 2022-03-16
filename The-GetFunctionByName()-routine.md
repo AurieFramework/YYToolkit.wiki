@@ -9,13 +9,13 @@ bool GetFunctionByName(
 ```
 
 ## Parameters
-_Name_
+#### Name
 
 The name of the built-in function. These are the same as the function names used in GameMaker Language, and are case-insensitive.
 
 Thus, ``room_goto`` is the same as ``RoOm_GoTo``, and both will find the same function.
 
-_outRoutine_
+#### outRoutine
 
 A reference to a TRoutine function pointer, which will receive the address of the built-in function.
 
