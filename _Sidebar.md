@@ -7,3 +7,4 @@
 - [GetGlobalInstance](https://github.com/Archie-osu/YYToolkit/wiki/The-GetGlobalInstance()-routine)
 - [IsGameYYC](https://github.com/Archie-osu/YYToolkit/wiki/The-IsGameYYC()-routine)
 - [IsYYC (deprecated)](https://github.com/Archie-osu/YYToolkit/wiki/The-IsGameYYC()-routine)
+- [CallBuiltin](https://github.com/Archie-osu/YYToolkit/wiki/The-CallBuiltin()-routine)
