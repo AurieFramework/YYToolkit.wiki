@@ -20,4 +20,4 @@ Otherwise, the function returns `false` and ``outInstance``'s contents are uncha
 
 ## Remarks
 
-Due to how lookups of the global instance work in recent YYToolkit versions, the function will fail if the runner doesn't have the ``@@GlobalScope@@`` function. This shouldn't be the case in anything newer than GMS version 1.4.9999
+Due to how lookups of the global instance work in recent YYToolkit versions, the function will fail if the runner doesn't have the ``@@GlobalScope@@`` function. This shouldn't be the case in anything newer than GMS version 1.4.9999.
