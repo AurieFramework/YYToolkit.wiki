@@ -1,7 +1,4 @@
-# Basic plugin usage
-- [Getting Started](https://github.com/Archie-osu/YYToolkit/wiki/Making-your-own-mods)
-# API Documentation
-## Functions
+## Core API
 - [GetFunctionByName](https://github.com/Archie-osu/YYToolkit/wiki/The-GetFunctionByName()-routine)
 - [GetSDKVersion](https://github.com/Archie-osu/YYToolkit/wiki/The-GetSDKVersion()-routine)
 - [GetGlobalInstance](https://github.com/Archie-osu/YYToolkit/wiki/The-GetGlobalInstance()-routine)
@@ -9,3 +6,8 @@
 - [IsYYC (deprecated)](https://github.com/Archie-osu/YYToolkit/wiki/The-IsGameYYC()-routine)
 - [CallBuiltin](https://github.com/Archie-osu/YYToolkit/wiki/The-CallBuiltin()-routine)
 - [FindPattern](https://github.com/Archie-osu/YYToolkit/wiki/The-FindPattern()-routine)
+## Plugins
+- [What are plugins?](https://github.com/Archie-osu/YYToolkit/wiki/An-introduction-into-plugins)
+- [PluginEntry](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry()-routine)
+- [PluginUnload](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginUnload()-routine)
+- [Handling Events](https://github.com/Archie-osu/YYToolkit/wiki/Handling-events)
