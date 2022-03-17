@@ -1,6 +1,6 @@
 Events are a substantial part of making plugins, as they allow you to run code in-sync with the game.
 
-All events (including custom ones) are handled by a plugin's event handler, the prototype of which can be seen below.)
+All events (including custom ones) are handled by a plugin's event handler, the prototype of which can be seen below.
 
 A plugin may register it's event handler routine by setting the `PluginHandler` pointer inside it's plugin object.
 
@@ -14,11 +14,11 @@ YYTKStatus EventHandler(
 );
 ```
 ## Parameters
-*PluginObject*
+#### PluginObject
 
 The internal object representing a plugin entry. You may keep a pointer to this object, as it is always accessible throughout the lifetime of the plugin (ie. from the start of `PluginEntry()`, up until the end of the optional `PluginUnload`).
 
-*Event*
+#### Event
 
 This object is a pointer to a base class. The actual type is determined by the return value of ``Event->GetEventType()``, which returns a member of the ``EventType`` enum.
 
