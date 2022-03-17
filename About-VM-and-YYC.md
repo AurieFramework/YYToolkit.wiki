@@ -32,7 +32,7 @@ struct CODEChunk
             uint16_t nArgumentsCount;
             int32_t nBytecodeOffset;
             uint32_t nOffset;
-        } nEntries[nEntryCount]
+        } nEntries[nEntryCount];
     } pList;
 };
 ```
@@ -70,7 +70,7 @@ There's the two big reasons why C++ is such a headache to decompile:
 - Optimization
   - Various things are inlined, division and multiplication may be turned into bitshifts...
 - Virtually no debug information
-  - Except maybe RTTI or some DWARF debug info
+  - Except maybe RTTI or some DWARF debug info (hi, Nik!)
 
 Let's make an example with YYToolkit's [IsGameYYC](https://github.com/Archie-osu/YYToolkit/blob/stable/YYToolkit/Src/Core/Features/API/API.cpp#L53) function:
 ![DecompVsSource](https://user-images.githubusercontent.com/61205459/158840350-a72b2569-e29f-443b-8cd4-1fcbbac03934.png)
