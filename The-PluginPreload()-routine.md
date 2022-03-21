@@ -43,3 +43,6 @@ This function will **NOT** be called on any versions earlier than v0.1.1!
 
 This function is only called if Early Launch is enabled.
 
+If you decide to call built-in game functions, it may result in undefined behavior due to most of the runner's internal structures not being initialized by the time this function is called. 
+
+To prevent this, consider moving the misbehaving code to ``PluginEntry() ``. 
