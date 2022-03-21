@@ -27,7 +27,7 @@ YYTKStatus PluginPreload(
 ```
 
 ## Parameters
-_PluginObject_ 
+#### PluginObject
 
 The internal object representing a plugin entry. You may save a pointer to this object.
 
