@@ -4,7 +4,7 @@ It should be used for low-level hooks on functions that only get called early in
 
 It is not advised you use this function unless you absolutely need your plugin to respond to Early Launch being enabled.
 
-This function is synchronous with YYToolkit's main thread, and **will** pause execution of the tool if one of the plugins gets into an infinite loop.
+This function is synchronous with YYToolkit's main thread, and **will** pause execution of the tool if one of the plugins implementing it gets into an infinite loop.
 
 Thus, one should avoid calling functions like MessageBoxA, because it makes the tool wait until it's clicked off.
 ## Example
@@ -45,4 +45,4 @@ This function is only called if Early Launch is enabled.
 
 If you decide to call built-in game functions, it may result in undefined behavior due to most of the runner's internal structures not being initialized by the time this function is called. 
 
-To prevent this, consider moving the misbehaving code to ``PluginEntry() ``. 
+To prevent this, consider moving the misbehaving code to ``PluginEntry()``. 
