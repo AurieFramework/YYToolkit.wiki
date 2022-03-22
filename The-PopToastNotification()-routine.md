@@ -9,6 +9,9 @@ void PopToastNotification(
 );
 ```
 
+## Example look
+![ExampleToast](https://user-images.githubusercontent.com/61205459/159413858-641f8005-051a-4355-8fbf-f7c1a4f3fb2f.png)
+
 ## Parameters
 #### Text
 
