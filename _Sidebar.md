@@ -6,6 +6,7 @@
 - [IsYYC (deprecated)](https://github.com/Archie-osu/YYToolkit/wiki/The-IsGameYYC()-routine)
 - [CallBuiltin](https://github.com/Archie-osu/YYToolkit/wiki/The-CallBuiltin()-routine)
 - [FindPattern](https://github.com/Archie-osu/YYToolkit/wiki/The-FindPattern()-routine)
+- [PopToastNotification](https://github.com/Archie-osu/YYToolkit/wiki/The-PopToastNotification()-routine)
 ## Plugins
 - [What are plugins?](https://github.com/Archie-osu/YYToolkit/wiki/An-introduction-into-plugins)
 - [PluginEntry](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry()-routine)
