@@ -72,7 +72,7 @@ There's the two big reasons why C++ is such a headache to decompile:
 - Virtually no debug information
   - Except maybe RTTI or some DWARF debug info (hi, Nik!)
 
-Let's make an example with YYToolkit's [IsGameYYC](https://github.com/Archie-osu/YYToolkit/blob/stable/YYToolkit/Src/Core/Features/API/API.cpp#L53) function:
+Let's make an example with YYToolkit's [IsGameYYC](https://github.com/Archie-osu/YYToolkit/wiki/The-IsGameYYC-routine) function:
 ![DecompVsSource](https://user-images.githubusercontent.com/61205459/158840350-a72b2569-e29f-443b-8cd4-1fcbbac03934.png)
 
 As you can see, there's tons of mangled, even non-sensical output, together with no variable names or function names (beside the exported ``GetFunctionByName`` symbol).
