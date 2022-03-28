@@ -1,4 +1,4 @@
-Finds a built-in function by it's name, and returns the pointer to it.
+Checks if the game was made with YoYo Compiler.
 
 ## Syntax
 ```cpp
