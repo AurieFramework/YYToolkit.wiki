@@ -8,9 +8,6 @@ void PrintMessage(
 );
 ```
 
-## Example look
-TODO
-
 ## Parameters
 #### fmt
 
