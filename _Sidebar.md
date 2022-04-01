@@ -8,6 +8,7 @@
 - [FindPattern](https://github.com/Archie-osu/YYToolkit/wiki/The-FindPattern-routine)
 - [PopFileOpenDialog](https://github.com/Archie-osu/YYToolkit/wiki/The-PopFileOpenDialog-routine)
 - [PopToastNotification](https://github.com/Archie-osu/YYToolkit/wiki/The-PopToastNotification-routine)
+- [PrintMessage](https://github.com/Archie-osu/YYToolkit/wiki/The-PrintMessage-routine)
 ## Plugins
 - [What are plugins?](https://github.com/Archie-osu/YYToolkit/wiki/An-introduction-into-plugins)
 - [PluginEntry](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry-routine)
