@@ -32,13 +32,9 @@ Thus, ``room_goto`` is the same as ``RoOm_GoTo``, and both will call the same fu
 
 The instance that is referred to by the ``self`` keyword in GML.
 
-If the value is ``nullptr``, it might result in undefined behavior.
-
 #### Other
 
 The instance that is referred to by the ``other`` keyword in GML.
-
-If the value is ``nullptr``, using the ``other`` keyword might result in undefined behavior.
 
 #### Args
 
@@ -53,3 +49,7 @@ CallBuiltin(Result, Name, Self, Other, { 1337.0, "Example String", true });
 ## Return Value
 
 The function returns `true` if the call succeeded. Otherwise, the function returns false.
+
+## Remarks
+
+If both ``Self`` and ``Other`` are ``nullptr``, the function uses the global instance as both ``Self`` and ``Other``.
