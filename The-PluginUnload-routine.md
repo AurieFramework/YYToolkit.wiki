@@ -1,17 +1,16 @@
+
 The PluginUnload routine is called exactly once when a plugin is unloaded.
 
-The core module of YYToolkit calls this function on all loaded plugins if unloaded itself (by pressing END).
+It handles releasing of resources, and removal of callbacks.
 
-Thus, one should avoid calling functions like `MessageBoxA` or `Sleep`, because it makes the tool wait until they return.
+The plugin's [PluginEntry](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry-routine) should set the pointer to this function in `PluginObject->PluginUnload`. If no routine exists, this pointer is set to `nullptr`.
 
 ## Example
 ```cpp
-YYTKStatus PluginUnload(
-    YYTKPlugin* PluginObject // A pointer to the dedicated plugin object
-)
+YYTKStatus PluginUnload()
 {
     // Release buffers.
-    // Remove function hooks (the ones not handled by YYToolkit's Core)
+    // Remove function hooks (the ones not handled by YYToolkit's Core).
     return YYTK_OK; // Successful PluginUnload.
 }
 ```
@@ -19,16 +18,11 @@ This is an example of a PluginUnload function.
 
 ## Syntax
 ```cpp
-YYTKStatus PluginUnload(
-    YYTKPlugin* PluginObject
-);
+YYTKStatus PluginUnload();
 ```
-
 ## Parameters
-_PluginObject_ 
-
-The internal object representing a plugin entry. This object will cease to exist once the `PluginUnload` routine returns.
+This function has no parameters.
 
 ## Return Value
 
-The function returns `YYTK_OK` if unloading succeeds. In other cases, it returns a matching YYTKStatus to help with troubleshooting.
+The function must return `YYTK_OK` if unloading succeeds. In other cases, it returns a matching `YYTKStatus` to help with troubleshooting.
