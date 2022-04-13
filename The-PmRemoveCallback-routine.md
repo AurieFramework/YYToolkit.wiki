@@ -2,7 +2,7 @@ Removes a function from the callback table.
 
 ## Syntax
 ```cpp
-YYTKStatus PmCreateCallback(
+YYTKStatus PmRemoveCallback(
     CallbackAttributes_t* CallbackAttributes
 );
 ```
