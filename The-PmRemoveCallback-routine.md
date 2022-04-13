@@ -1,1 +1,20 @@
-<empty>
+Removes a function from the callback table.
+
+## Syntax
+```cpp
+YYTKStatus PmCreateCallback(
+    CallbackAttributes_t* CallbackAttributes
+);
+```
+
+## Parameters
+#### CallbackAttributes
+The callback identifier returned by [PmCreateCallback](https://github.com/Archie-osu/YYToolkit/wiki/The-PmCreateCallback-routine).
+
+## Return Value
+
+The function returns ``YYTK_OK`` on success.
+
+If the ``CallbackAttributes`` parameter is null, the function returns ``YYTK_INVALIDARG``.
+
+If the ``CallbackAttributes`` object no longer exists in the internal table, the function returns ``YYTK_NOT_FOUND``.
