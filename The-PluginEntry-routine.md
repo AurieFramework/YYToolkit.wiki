@@ -1,8 +1,10 @@
-The PluginEntry routine is called exactly once when a plugin is loaded.
 
-The core module of YYToolkit waits until all plugins are loaded before execution continues, and only then initializes the hooks.
+The PluginEntry routine is called exactly once after a plugin is loaded, and is responsible for initializing it.
 
-Thus, one should avoid calling functions like MessageBoxA, because it makes the tool wait until it's clicked off.
+For plugins located in the `autoexec` folder, this routine is called prior to YYTK's Core hooks initializing. 
+
+For plugins loaded dynamically, the routine is called immediately.
+
 ## Example
 ```cpp
 DllExport YYTKStatus PluginEntry(
@@ -24,13 +26,13 @@ YYTKStatus PluginEntry(
 ```
 
 ## Parameters
-_PluginObject_ 
+#### PluginObject
 
 The internal object representing a plugin entry. You may keep a pointer to this object, as it is always accessible throughout the lifetime of the plugin (ie. from the start of `PluginEntry()`, up until the end of the optional `PluginUnload`)
 
 ## Return Value
 
-The function returns `YYTK_OK` if initialization succeeds. In other cases, it returns a matching YYTKStatus to help with troubleshooting.
+The function must return `YYTK_OK` if initialization succeeds. Otherwise, it returns a matching `YYTKStatus` to help with troubleshooting.
 
 ## Remarks
 
@@ -40,11 +42,11 @@ Due to this function being called synchronously before any other initialization 
 - Infinite loops.
 - Recursive functions with no break conditions.
 - Calling `LoadPlugin` or `UnloadPlugin` - this may load more plugins / unload the current one.
-- Hooking already hooked functions - this can cause a crash.
 - Synchronizing with other threads - this can cause a deadlock.
 
 The following is 100% safe:
 - Open, read from, and write to files.
-- Allocate memory and initialize dynamic data structures (avoiding the functions listed above).
+- Allocate memory and initialize dynamic data structures.
 - Set global pointers to `nullptr`, putting off the initialization of dynamic members.
-- Call game functions that do not rely on hooks.
+- Call API functions.
+- Initializing callbacks.
