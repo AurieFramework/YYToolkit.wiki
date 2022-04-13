@@ -12,8 +12,8 @@
 ## Plugins
 - [What are plugins?](https://github.com/Archie-osu/YYToolkit/wiki/An-introduction-into-plugins)
 - [PluginEntry](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry-routine)
+- [PluginPreload](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginPreload-routine) 
 - [PluginUnload](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginUnload-routine)
 - [Handling Events](https://github.com/Archie-osu/YYToolkit/wiki/Handling-events)
-- [PluginPreload](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginPreload-routine) 
 ## Writeups
 - [About VM and YYC](https://github.com/Archie-osu/YYToolkit/wiki/About-VM-and-YYC)
