@@ -9,6 +9,9 @@
 - [PopFileOpenDialog](https://github.com/Archie-osu/YYToolkit/wiki/The-PopFileOpenDialog-routine)
 - [PopToastNotification](https://github.com/Archie-osu/YYToolkit/wiki/The-PopToastNotification-routine)
 - [PrintMessage](https://github.com/Archie-osu/YYToolkit/wiki/The-PrintMessage-routine)
+- [PmCreateCallback](https://github.com/Archie-osu/YYToolkit/wiki/The-PmCreateCallback-routine)
+- [PmRemoveCallback](https://github.com/Archie-osu/YYToolkit/wiki/The-PmRemoveCallback-routine)
+- [PmGetPluginAttributes](https://github.com/Archie-osu/YYToolkit/wiki/The-PmGetPluginAttributes-routine)
 ## Plugins
 - [What are plugins?](https://github.com/Archie-osu/YYToolkit/wiki/An-introduction-into-plugins)
 - [PluginEntry](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry-routine)
