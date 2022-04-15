@@ -3,12 +3,16 @@ Writes output to stdout, without breaking console input / output like regular pr
 ## Syntax
 ```cpp
 void PrintMessage(
+    Color_t color,
     const char* fmt,
     ...
 );
 ```
 
 ## Parameters
+#### color
+The color in which the text will be printed. Use ``CLR_DEFAULT`` for the default color.
+
 #### fmt
 
 A format string to be printed - the formatting is same as in [printf](https://www.cplusplus.com/reference/cstdio/printf/)
