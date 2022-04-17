@@ -21,6 +21,6 @@ A reference to a ``PluginAttributes_t*`` object. You needn't keep a pointer to t
 
 The function returns `YYTK_OK` if the function succeeds and ``outAttributes`` is set.
 
-The function returns `YYTK_INVALIDARG` if ``pObject`` isn't a valid.
+The function returns `YYTK_INVALIDARG` if ``pObject`` isn't valid.
 
 The function returns `YYTK_NOT_FOUND` if the plugin attributes aren't present in the internal list.
