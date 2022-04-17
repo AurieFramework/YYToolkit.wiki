@@ -2,11 +2,11 @@ Finds an array of bytes in memory, and returns the base address.
 
 ## Syntax
 ```cpp
-unsigned long FindPattern(
+uintptr_t FindPattern(
     const char* Pattern,
     const char* Mask,
-    unsigned long Base,
-    unsigned long Size
+    uintptr_t Base,
+    uintptr_t Size
 );
 ```
 
