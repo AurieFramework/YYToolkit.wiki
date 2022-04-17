@@ -12,6 +12,7 @@
 - [PmCreateCallback](https://github.com/Archie-osu/YYToolkit/wiki/The-PmCreateCallback-routine)
 - [PmRemoveCallback](https://github.com/Archie-osu/YYToolkit/wiki/The-PmRemoveCallback-routine)
 - [PmGetPluginAttributes](https://github.com/Archie-osu/YYToolkit/wiki/The-PmGetPluginAttributes-routine)
+- [PmSetExported](https://github.com/Archie-osu/YYToolkit/wiki/The-PmSetExported-routine)
 ## Plugins
 - [What are plugins?](https://github.com/Archie-osu/YYToolkit/wiki/An-introduction-into-plugins)
 - [PluginEntry](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry-routine)
