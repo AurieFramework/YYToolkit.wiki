@@ -2,7 +2,7 @@ Creates a native file select dialog using the [Portable-File-Dialogs](https://gi
 
 ## Syntax
 ```cpp
-void PopToastNotification(
+void PopFileOpenDialog(
     const std::string& WindowTitle,
     const std::string& InitialPath,
     const std::vector<std::string>& Filters,
