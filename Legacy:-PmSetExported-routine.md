@@ -20,7 +20,7 @@ YYTKStatus PmSetExported(
 
 The attributes of the plugin object to which the function belongs to. 
 
-Plugins can get a pointer to this opaque structure via the [PmGetPluginAttributes](https://github.com/Archie-osu/YYToolkit/wiki/The-PmGetPluginAttributes-routine) function.
+Plugins can get a pointer to this opaque structure via the [PmGetPluginAttributes](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-PmGetPluginAttributes-routine) function.
 
 #### szRoutineName
 
