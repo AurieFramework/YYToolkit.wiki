@@ -1,3 +1,7 @@
+# You are reading the documentation of YYToolkit Legacy (v2.x.x) - for documentation on current-gen YYTK, see the [Homepage](https://github.com/AurieFramework/YYToolkit/wiki/Home).
+
+---
+
 Set a function as exported, allowing for it to be called by other plugins.
 
 This function should only be called from the PluginEntry or PluginPreload routines.
