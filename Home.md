@@ -10,6 +10,7 @@ If you're looking to chat or for help regarding the tool, feel free to visit the
   - [GetGlobalInstance](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetGlobalInstance)
   - [CreateCallback](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CreateCallback)
   - [GetInstanceMember](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetInstanceMember)
+  - [EnumInstanceMembers](https://github.com/AurieFramework/YYToolkit/wiki/Next:-EnumInstanceMembers)
 
 # YYToolkit v2.x.x (Legacy)
 - ### Core API
