@@ -1,3 +1,7 @@
+# You are reading the documentation of YYToolkit Legacy (v2.x.x) - for documentation on current-gen YYTK, see the [Homepage](https://github.com/AurieFramework/YYToolkit/wiki/Home).
+
+---
+
 Registers and creates a callback routine for a plugin.
 
 ## Syntax
