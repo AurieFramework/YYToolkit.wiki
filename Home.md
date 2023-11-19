@@ -30,6 +30,6 @@ If you're looking to chat or for help regarding the tool, feel free to visit the
   - [PluginEntry](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-PluginEntry-routine)
   - [PluginPreload](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-PluginPreload-routine) 
   - [PluginUnload](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-PluginUnload-routine)
-  - [Handling Events](https://github.com/AurieFramework/YYToolkit/wiki/Legacy-:Handling-events)
+  - [Handling Events](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-Handling-events)
 - ### Writeups
   - [About VM and YYC](https://github.com/AurieFramework/YYToolkit/wiki/About-VM-and-YYC)
