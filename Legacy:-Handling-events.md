@@ -1,3 +1,6 @@
+# You are reading the documentation of YYToolkit Legacy (v2.x.x) - for documentation on current-gen YYTK, see the [Homepage](https://github.com/AurieFramework/YYToolkit/wiki/Home).
+
+---
 
 Events are a substantial part of making plugins, as they allow you to run code in-sync with the game.
 
