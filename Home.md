@@ -4,7 +4,11 @@ If you're looking to chat or for help regarding the tool, feel free to visit the
 
 ---
 # YYToolkit v3.x.x 
-- TBD
+- ### Module Interface
+  - [GetNamedRoutineIndex](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetNamedRoutineIndex)
+  - [GetNamedRoutinePointer](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetNamedRoutinePointer)
+  - [GetGlobalInstance](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetGlobalInstance)
+  - [CreateCallback](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CreateCallback)
 
 # YYToolkit v2.x.x (Legacy)
 - ### Core API
