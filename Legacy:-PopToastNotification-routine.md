@@ -1,3 +1,7 @@
+# You are reading the documentation of YYToolkit Legacy (v2.x.x) - for documentation on current-gen YYTK, see the [Homepage](https://github.com/AurieFramework/YYToolkit/wiki/Home).
+
+---
+
 Creates a native toast notification using the [Portable-File-Dialogs](https://github.com/samhocevar/portable-file-dialogs) API.
 
 ## Syntax
