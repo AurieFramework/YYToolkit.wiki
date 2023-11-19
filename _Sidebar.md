@@ -1,3 +1,5 @@
+# Quick Access
+- [Homepage](https://github.com/AurieFramework/YYToolkit/wiki)
 # Documentation
 - [YYToolkit v3](https://github.com/AurieFramework/YYToolkit/wiki#yytoolkit-v3xx)
 - [YYToolkit Legacy](https://github.com/AurieFramework/YYToolkit/wiki#yytoolkit-v2xx-legacy)
