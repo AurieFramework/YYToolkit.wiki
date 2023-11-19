@@ -6,7 +6,7 @@ The PluginUnload routine is called exactly once when a plugin is unloaded.
 
 It handles releasing of resources, and removal of callbacks.
 
-The plugin's [PluginEntry](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry-routine) should set the pointer to this function in `PluginObject->PluginUnload`. If no routine exists, this pointer is set to `nullptr`.
+The plugin's [PluginEntry](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-PluginEntry-routine) should set the pointer to this function in `PluginObject->PluginUnload`. If no routine exists, this pointer is set to `nullptr`.
 
 ## Example
 ```cpp
