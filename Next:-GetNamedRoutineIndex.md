@@ -14,7 +14,7 @@ A pointer to the buffer containing the name of the object to look up. This param
 
 #### FunctionIndex
 
-A pointer to an 32-bit integer, which recieves the index of the object being looked up. This pointer is only written to if and when the function succeeds. If the function fails, the contents of the pointed-to variable are guaranteed to remain untouched.
+A pointer to an 32-bit integer, which receives the index of the object being looked up. This pointer is only written to if and when the function succeeds. If the function fails, the contents of the pointed-to variable are guaranteed to remain untouched.
 
 ## Return Value
 The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If the internal runner function needed for looking up named objects isn't available, the ``AURIE_MODULE_INTERNAL_ERROR`` status code is returned. The function returns ``AURIE_OBJECT_NOT_FOUND`` if the lookup failed.
