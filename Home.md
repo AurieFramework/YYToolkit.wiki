@@ -3,10 +3,10 @@ Welcome to YYToolkit's wiki!
 If you're looking to chat or for help regarding the tool, feel free to visit the [YYToolkit Discord Server](https://discord.com/invite/vbT8Ed4cpq)!
 
 ---
-# YYToolkit v3 (Next) Documentation
+# YYToolkit v3.x.x 
 - TBD
 
-# YYToolkit v2.x.x (Legacy) Documentation
+# YYToolkit v2.x.x (Legacy)
 - ### Core API
   - [GetFunctionByName](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-GetFunctionByName-routine)
   - [GetSDKVersion](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-GetSDKVersion-routine)
