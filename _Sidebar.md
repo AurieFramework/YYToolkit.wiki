@@ -1,23 +1,5 @@
-## Core API
-- [GetFunctionByName](https://github.com/Archie-osu/YYToolkit/wiki/The-GetFunctionByName-routine)
-- [GetSDKVersion](https://github.com/Archie-osu/YYToolkit/wiki/The-GetSDKVersion-routine)
-- [GetGlobalInstance](https://github.com/Archie-osu/YYToolkit/wiki/The-GetGlobalInstance-routine)
-- [IsGameYYC](https://github.com/Archie-osu/YYToolkit/wiki/The-IsGameYYC-routine)
-- [CallBuiltin](https://github.com/Archie-osu/YYToolkit/wiki/The-CallBuiltin-routine)
-- [FindPattern](https://github.com/Archie-osu/YYToolkit/wiki/The-FindPattern-routine)
-- [PopFileOpenDialog](https://github.com/Archie-osu/YYToolkit/wiki/The-PopFileOpenDialog-routine)
-- [PopToastNotification](https://github.com/Archie-osu/YYToolkit/wiki/The-PopToastNotification-routine)
-- [PrintMessage](https://github.com/Archie-osu/YYToolkit/wiki/The-PrintMessage-routine)
-- [PrintError](https://github.com/Archie-osu/YYToolkit/wiki/The-PrintError-routine)
-- [PmCreateCallback](https://github.com/Archie-osu/YYToolkit/wiki/The-PmCreateCallback-routine)
-- [PmRemoveCallback](https://github.com/Archie-osu/YYToolkit/wiki/The-PmRemoveCallback-routine)
-- [PmGetPluginAttributes](https://github.com/Archie-osu/YYToolkit/wiki/The-PmGetPluginAttributes-routine)
-- [PmSetExported](https://github.com/Archie-osu/YYToolkit/wiki/The-PmSetExported-routine)
-## Plugins
-- [What are plugins?](https://github.com/Archie-osu/YYToolkit/wiki/An-introduction-into-plugins)
-- [PluginEntry](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginEntry-routine)
-- [PluginPreload](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginPreload-routine) 
-- [PluginUnload](https://github.com/Archie-osu/YYToolkit/wiki/The-PluginUnload-routine)
-- [Handling Events](https://github.com/Archie-osu/YYToolkit/wiki/Handling-events)
+## Documentation
+  - [YYToolkit v3](https://github.com/AurieFramework/YYToolkit/wiki#yytoolkit-v3xx)
+  - [YYToolkit Legacy](https://github.com/AurieFramework/YYToolkit/wiki#yytoolkit-v2xx-legacy)
 ## Writeups
-- [About VM and YYC](https://github.com/Archie-osu/YYToolkit/wiki/About-VM-and-YYC)
+  - [About VM and YYC](https://github.com/Archie-osu/YYToolkit/wiki/About-VM-and-YYC)
