@@ -1,3 +1,6 @@
+# You are reading the documentation of YYToolkit Legacy (v2.x.x) - for documentation on current-gen YYTK, see the [Homepage](https://github.com/AurieFramework/YYToolkit/wiki/Home).
+
+---
 
 The PluginEntry routine is called exactly once after a plugin is loaded, and is responsible for initializing it.
 
