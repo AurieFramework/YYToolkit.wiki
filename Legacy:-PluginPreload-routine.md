@@ -1,3 +1,6 @@
+# You are reading the documentation of YYToolkit Legacy (v2.x.x) - for documentation on current-gen YYTK, see the [Homepage](https://github.com/AurieFramework/YYToolkit/wiki/Home).
+
+---
 
 If Early Launch is enabled, the PluginPreload routine is called exactly once, before YYToolkit hands control over to the runner's `main()` function. 
 
