@@ -1,3 +1,7 @@
+# You are reading the documentation of YYToolkit Legacy (v2.x.x) - for documentation on current-gen YYTK, see the [Homepage](https://github.com/AurieFramework/YYToolkit/wiki/Home).
+
+---
+
 Calls a built-in GML function with custom arguments and instances.
 Functionally the same as doing ``my_function(my_argument)`` in GML.
 
