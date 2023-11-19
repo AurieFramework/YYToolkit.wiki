@@ -17,10 +17,10 @@ YYTKStatus PmCreateCallback(
 
 ## Parameters
 #### pObjectAttributes
-Attributes of the owner plugin object. Plugins should use [PmGetPluginAttributes](https://github.com/Archie-osu/YYToolkit/wiki/The-PmGetPluginAttributes-routine) to get an opaque pointer to the structure.
+Attributes of the owner plugin object. Plugins should use [PmGetPluginAttributes](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-PmGetPluginAttributes-routine) to get an opaque pointer to the structure.
 
 #### outAttributes
-A reference to a ``CallbackAttributes_t`` pointer. Plugins should keep this pointer for use in a [PmRemoveCallback](https://github.com/Archie-osu/YYToolkit/wiki/The-PmRemoveCallback-routine) call.
+A reference to a ``CallbackAttributes_t`` pointer. Plugins should keep this pointer for use in a [PmRemoveCallback](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-PmRemoveCallback-routine) call.
 
 #### pfnCallback
 
