@@ -9,6 +9,7 @@ If you're looking to chat or for help regarding the tool, feel free to visit the
   - [GetNamedRoutinePointer](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetNamedRoutinePointer)
   - [GetGlobalInstance](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetGlobalInstance)
   - [CreateCallback](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CreateCallback)
+  - [GetInstanceMember](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetInstanceMember)
 
 # YYToolkit v2.x.x (Legacy)
 - ### Core API
