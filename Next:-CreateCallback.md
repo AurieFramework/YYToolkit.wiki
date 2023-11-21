@@ -31,7 +31,7 @@ The templated parameters provided to ``FunctionWrapper`` are dependant upon the 
 | EVENT_FRAME       | FWFrame         |
 | EVENT_RESIZE      | FWResize        |
 | EVENT_SCRIPT_CALL | FWScriptEvent   |
-| EVENT_WNDPROC     | FwWndProc       |
+| EVENT_WNDPROC     | FWWndProc       |
 #### Priority
 The order in which callbacks are called by the tool is determined based off their priority. Callbacks are called from highest-priority to lowest-priority, with the default priority being 0. Unless specifically needed, callers should pass 0 for this parameter.
 
