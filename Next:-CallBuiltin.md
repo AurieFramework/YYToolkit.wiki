@@ -3,7 +3,7 @@ Calls a GameMaker built-in function with user-specified arguments.
 ## Syntax
 ```cpp
 RValue CallBuiltin(
-    [in] const char* FunctionName,
+    [in] const char*         FunctionName,
     [in] std::vector<RValue> Arguments
 );
 ```
