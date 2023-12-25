@@ -17,10 +17,10 @@ If you're looking to chat or for help regarding the tool, feel free to visit the
   - [GetRunnerInterface](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetRunnerInterface)
   - [InvalidateAllCaches](https://github.com/AurieFramework/YYToolkit/wiki/Next:-InvalidateAllCaches)
   - [GetScriptData](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetScriptData)
-  - GetBuiltinVariableIndex
-  - GetBuiltinVariableInformation
-  - GetBuiltin
-  - SetBuiltin
+  - [GetBuiltinVariableIndex](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetBuiltinVariableIndex)
+  - [GetBuiltinVariableInformation](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetBuiltinVariableInformation)
+  - [GetBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetBuiltin)
+  - [SetBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-SetBuiltin)
 
 # YYToolkit v2.x.x (Legacy)
 - ### Core API
