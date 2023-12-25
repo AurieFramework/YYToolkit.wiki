@@ -1,5 +1,10 @@
 Accesses variables for a given instance / GameMaker struct.
 
+> [!NOTE]
+> This function operates only on GameMaker structs or instance pointers, not on generic data structures.
+>
+> To access members of other data structures (DS Maps, DS Lists, etc.), use built-in functions such as ``ds_map_find_value`` or ``ds_list_find_value``.
+
 ## Syntax
 ```cpp
 AurieStatus GetInstanceMember(
@@ -8,10 +13,9 @@ AurieStatus GetInstanceMember(
     [out] RValue*&    Member
 );
 ```
-
 ## Parameters
 #### Instance
-An object-typed RValue, containing the pointer to the instance the members of which will be enumerated. Given that RValues can be implicitely constructed from a ``CInstance*``, it is possible for callers to pass a ``CInstance*`` directly. Note that this method operates only on CInstance* or on GameMaker structs, not on other data structures like DSMaps or DSLists. To access members of those data structures, callers should consider using GameMaker built-in functions, such as ``ds_map_find_value`` or ``ds_list_find_value``.
+An object-typed RValue, containing the pointer to the instance the members of which will be enumerated. Given that RValues can be implicitely constructed from a ``CInstance*``, it is possible for callers to pass a ``CInstance*`` directly.
 
 #### MemberName
 A pointer to an read-only buffer containing the name of the member which will be looked up. Note this lookup is case-sensitive. 
