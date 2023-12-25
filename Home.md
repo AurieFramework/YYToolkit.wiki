@@ -8,11 +8,19 @@ If you're looking to chat or for help regarding the tool, feel free to visit the
   - [GetNamedRoutineIndex](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetNamedRoutineIndex)
   - [GetNamedRoutinePointer](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetNamedRoutinePointer)
   - [GetGlobalInstance](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetGlobalInstance)
+  - [CallBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CallBuiltin)
+  - [CallBuiltinEx](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CallBuiltinEx)
   - [CreateCallback](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CreateCallback)
   - [RemoveCallback](https://github.com/AurieFramework/YYToolkit/wiki/Next:-RemoveCallback)
   - [GetInstanceMember](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetInstanceMember)
   - [EnumInstanceMembers](https://github.com/AurieFramework/YYToolkit/wiki/Next:-EnumInstanceMembers)
+  - [GetRunnerInterface](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetRunnerInterface)
+  - [InvalidateAllCaches](https://github.com/AurieFramework/YYToolkit/wiki/Next:-InvalidateAllCaches)
   - [GetScriptData](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetScriptData)
+  - GetBuiltinVariableIndex
+  - GetBuiltinVariableInformation
+  - GetBuiltin
+  - SetBuiltin
 
 # YYToolkit v2.x.x (Legacy)
 - ### Core API
