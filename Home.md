@@ -21,6 +21,7 @@ If you're looking to chat or for help regarding the tool, feel free to visit the
   - [GetBuiltinVariableInformation](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetBuiltinVariableInformation)
   - [GetBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetBuiltin)
   - [SetBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-SetBuiltin)
+  - [GetArrayEntry](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetArrayEntry)
 
 # YYToolkit v2.x.x (Legacy)
 - ### Core API
