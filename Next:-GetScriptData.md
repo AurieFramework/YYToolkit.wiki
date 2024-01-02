@@ -11,7 +11,7 @@ AurieStatus GetScriptData(
 ## Parameters
 #### Index
 The index of an element within the runner's script array, the data of which to retrieve. 
-> [!NOTE] 
+> [!IMPORTANT] 
 > Script IDs returned by both GameMaker built-in functions and the [GetNamedRoutineIndex](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetNamedRoutineIndex) function are offset by 100 000 due to how asset IDs are reserved. 
 >
 > To convert a script ID into the array index required by this function, subtract 100 000 from it.
