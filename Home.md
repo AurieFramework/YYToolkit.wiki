@@ -22,6 +22,10 @@ If you're looking to chat or for help regarding the tool, feel free to visit the
   - [GetBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetBuiltin)
   - [SetBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-SetBuiltin)
   - [GetArrayEntry](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetArrayEntry)
+  - [GetArraySize](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetArraySize)
+- ### Guides
+  - [Hooking game functions](https://github.com/AurieFramework/YYToolkit/wiki/Guide:-Hooking-game-functions)
+  
 
 # YYToolkit v2.x.x (Legacy)
 - ### Core API
