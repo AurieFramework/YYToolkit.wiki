@@ -24,7 +24,7 @@ void ExampleFunction(
     IN FunctionWrapper<...>& FunctionContext // alternatively FWType& FunctionContext
 );
 ```
-The templated parameters provided to ``FunctionWrapper`` are dependant upon the ``Trigger`` parameter passed into the function. Predefined types exist for the callbacks handled by the tool, and are prefixed with FW. For more information on how to use FunctionWrappers correctly, visit the [FunctionWrapper](https://github.com/AurieFramework/YYToolkit/wiki/Next:-Using-FunctionWrappers) wiki page.
+The templated parameters provided to ``FunctionWrapper`` are dependant upon the ``Trigger`` parameter passed into the function. Predefined types exist for the callbacks handled by the tool, and are prefixed with FW.
 | Trigger           | Type            | Target event                      |
 |:-----------------:|:---------------:| :---------------------------------:
 | EVENT_OBJECT_CALL | FWCodeEvent     | Object events (Create, Step, ...) |
