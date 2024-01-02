@@ -21,4 +21,4 @@ A reference to a pointer-sized buffer, into which the pointer to the variable at
 If the function fails, the value stored within this buffer is guaranteed to remain unchanged. 
 
 ## Return Value
-The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If the information needed for looking up array elements isn't available, the ``AURIE_MODULE_INTERNAL_ERROR`` status code is returned. The function returns ``AURIE_INVALID_PARAMETER`` if the lookup failed due to ``ArrayIndex`` exceeding the size of the array, or if the ``Value`` argument isn't an array. 
+The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If the information needed for looking up array elements isn't available, the ``AURIE_MODULE_INTERNAL_ERROR`` status code is returned. The function returns ``AURIE_INVALID_PARAMETER`` if the lookup failed due to ``ArrayIndex`` exceeding the size of the array, or if the ``Value`` argument isn't an array. If the function failed to determine the array size, ``AURIE_EXTERNAL_ERROR`` is returned.
