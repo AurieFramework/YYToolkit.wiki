@@ -25,13 +25,13 @@ void ExampleFunction(
 );
 ```
 The templated parameters provided to ``FunctionWrapper`` are dependant upon the ``Trigger`` parameter passed into the function. Predefined types exist for the callbacks handled by the tool, and are prefixed with FW. For more information on how to use FunctionWrappers correctly, visit the [FunctionWrapper](https://github.com/AurieFramework/YYToolkit/wiki/Next:-Using-FunctionWrappers) wiki page.
-|   Event Trigger   |      FWType     |
-|:-----------------:|:---------------:|
-| EVENT_OBJECT_CALL | FWCodeEvent     |
-| EVENT_FRAME       | FWFrame         |
-| EVENT_RESIZE      | FWResize        |
-| EVENT_SCRIPT_CALL | FWScriptEvent   |
-| EVENT_WNDPROC     | FWWndProc       |
+| Trigger           | Type            | Target event                      |
+|:-----------------:|:---------------:| :---------------------------------:
+| EVENT_OBJECT_CALL | FWCodeEvent     | Object events (Create, Step, ...) |
+| EVENT_FRAME       | FWFrame         | Frame rendering (Present)         |
+| EVENT_RESIZE      | FWResize        | Window resizing (ResizeBuffers)   |
+| EVENT_SCRIPT_CALL | FWScriptEvent   | Script invocations **(VM-only)**  |
+| EVENT_WNDPROC     | FWWndProc       | Generic window events             |
 #### Priority
 The order in which callbacks are called by the tool is determined based off their priority. Callbacks are called from highest-priority to lowest-priority, with the default priority being 0. Unless specifically needed, callers should pass 0 for this parameter.
 
