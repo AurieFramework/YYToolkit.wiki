@@ -100,7 +100,7 @@ You may create a hook on a script function by using [GetNamedRoutinePointer](htt
 CScript* script_data = nullptr;
 int script_index = 0;
 
-// Get the script index
+// Get the script data
 g_YYTKInterface->GetNamedRoutinePointer(
     "Target script name",
     reinterpret_cast<PVOID*>(&script data)
