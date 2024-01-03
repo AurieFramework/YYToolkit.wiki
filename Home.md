@@ -23,6 +23,9 @@ If you're looking to chat or for help regarding the tool, feel free to visit the
   - [SetBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-SetBuiltin)
   - [GetArrayEntry](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetArrayEntry)
   - [GetArraySize](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetArraySize)
+  - [GetRoomData](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetRoomData)
+  - [GetCurrentRoomData](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetCurrentRoomData)
+  - [GetInstanceObject](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetInstanceObject)
 - ### Guides
   - [Hooking game functions](https://github.com/AurieFramework/YYToolkit/wiki/Guide:-Hooking-game-functions)
   
