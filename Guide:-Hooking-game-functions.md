@@ -94,23 +94,16 @@ The function always returns the reference pased into the ``ReturnValue`` paramet
 > The engine may become "confused" on what the return value is, which could have an impact on game stability.
 
 ## Example
-You may create a hook on a script function by using [GetScriptData](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetScriptData) together with a script ID obtained from [GetNamedRoutineIndex](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetNamedRoutineIndex), and extracting the function pointer from the ``CScript`` object.
+You may create a hook on a script function by using [GetNamedRoutinePointer](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetNamedRoutinePointer), and extracting the function pointer from the ``CScript`` object.
 
 ```cpp
-PFUNC_YYGMLScript original_function = nullptr;
+CScript* script_data = nullptr;
 int script_index = 0;
 
 // Get the script index
-g_YYTKInterface->GetNamedRoutineIndex(
+g_YYTKInterface->GetNamedRoutinePointer(
     "Target script name",
-    &script_index
-);
-
-// Get the script data via the index
-CScript* script_data = nullptr;
-g_YYTKInterface->GetScriptData(
-    script_index - 100'000,
-    script_data
+    reinterpret_cast<PVOID*>(&script data)
 );
 
 // Create the hook
