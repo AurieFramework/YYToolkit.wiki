@@ -18,3 +18,6 @@ To enable internal structure access, go into your plugin's "Project Properties" 
 Under ``C/C++``, go into the ``Preprocessor`` page, and add the ``YYTK_DEFINE_INTERNAL;`` definition before all the other definitions.
 
 <img src="https://github.com/AurieFramework/YYToolkit/assets/61205459/dcd80c37-d4d5-40fc-b664-c7c3dfa43ba3" width="750">
+
+## Disabling internal structure access
+To disable internal structure access, remove the ``YYTK_DEFINE_INTERNAL;`` preprocessor definition from all configurations and platforms.
