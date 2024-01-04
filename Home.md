@@ -28,6 +28,7 @@ If you're looking to chat or for help regarding the tool, feel free to visit the
   - [GetInstanceObject](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetInstanceObject)
 - ### Guides
   - [Hooking game functions](https://github.com/AurieFramework/YYToolkit/wiki/Guide:-Hooking-game-functions)
+  - [Internal structure access](https://github.com/AurieFramework/YYToolkit/wiki/Guide:-Internal-structure-access)
   
 
 # YYToolkit v2.x.x (Legacy)
