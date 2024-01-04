@@ -103,7 +103,7 @@ int script_index = 0;
 // Get the script data
 g_YYTKInterface->GetNamedRoutinePointer(
     "Target script name",
-    reinterpret_cast<PVOID*>(&script data)
+    reinterpret_cast<PVOID*>(&script_data)
 );
 
 // Create the hook
