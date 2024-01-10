@@ -2,7 +2,7 @@ Invokes a caller-defined function in the context of an object, similar to the ``
 
 ## Syntax
 ```cpp
-AurieStatus EnumInstanceMembers(
+AurieStatus InvokeWithObject(
     [in] const RValue&      Object,
     [in] std::function<...> Method
 );
