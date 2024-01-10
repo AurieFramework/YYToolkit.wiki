@@ -26,6 +26,7 @@ If you're looking to chat or for help regarding the tool, feel free to visit the
   - [GetRoomData](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetRoomData)
   - [GetCurrentRoomData](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetCurrentRoomData)
   - [GetInstanceObject](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetInstanceObject)
+  - [InvokeWithObject](https://github.com/AurieFramework/YYToolkit/wiki/Next:-InvokeWithObject)
 - ### Guides
   - [Hooking game functions](https://github.com/AurieFramework/YYToolkit/wiki/Guide:-Hooking-game-functions)
   - [Internal structure access](https://github.com/AurieFramework/YYToolkit/wiki/Guide:-Internal-structure-access)
