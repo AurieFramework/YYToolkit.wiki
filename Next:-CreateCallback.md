@@ -18,7 +18,7 @@ A pointer to the module that is registering this callback. If a valid module is 
 The specific event to listen for. Values here must not be bitwise-ORed together, as the system is not meant to handle one function being registered for multiple triggers. The trigger type specified here dictates the parameters passed into the function pointed-to by the ``Routine`` argument.
 
 #### Routine
-A pointer to a function responsible for handling the callback. The prototype for this function must be as follows:
+A pointer to a function responsible for handling the callback. Each routine registered must be unique, making it impossible to create a callback handler that handles multiple types of callbacks. The prototype for a callback function must be as follows:
 ```cpp
 void ExampleFunction(
     IN FWCodeEvent& FunctionContext // replace FWCodeEvent& with the corresponding type
