@@ -2,7 +2,7 @@ Uses the ``Code_Variable_FindAlloc_Slot_From_Name`` function to allocate or find
 
 ## Syntax
 ```cpp
-AurieStatus GetNamedRoutineIndex(
+AurieStatus GetVariableSlot(
     [in]  const RValue& Object,
     [in]  const char*   VariableName
     [out] int32_t&      Hash
@@ -11,8 +11,10 @@ AurieStatus GetNamedRoutineIndex(
 
 ## Parameters
 #### Object
+This parameter is reserved for future use. Currently ignored.
 
 #### VariableName
+A pointer to a buffer that contains the name of the variable whose name will be converted to a slot ID.
 
 #### Hash
 A reference to a 32-bit integer, into which the hash of ``VariableName`` will be written. If the function fails, the value in the buffer referenced by ``Hash`` isn't overwritten.
