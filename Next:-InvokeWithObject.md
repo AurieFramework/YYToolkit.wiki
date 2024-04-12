@@ -13,7 +13,7 @@ AurieStatus InvokeWithObject(
 An RValue storing either a string or a numeric type. If the RValue stores a string (``VALUE_STRING``), the function treats this string as the name of an object asset. The ``Method`` function will be invoked for every active instance of this object in the current room. If the RValue stores a numeric type ``(VALUE_REAL, VALUE_INT32, or VALUE_INT64)``, the function treats the value as an instance ID. The ``Method`` function will only be invoked once.
 
 #### Method
-A pointer to a caller-defined callback function. This function is called fir every instance matching the searched object (see ``Object`` parameter for more information).
+A pointer to a caller-defined callback function. This function is called for every instance matching the searched object (see ``Object`` parameter for more information).
 The function should be of the following prototype:
 ```cpp
 void ExampleFunction(
