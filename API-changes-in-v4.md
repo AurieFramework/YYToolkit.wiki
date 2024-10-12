@@ -193,3 +193,23 @@ std::string cpp_string_casted = static_cast<std::string>(string_rvalue);
 
 ## Instances
 The ``at`` and ``operator[]`` methods have been removed from ``CInstance``.
+New methods can be used for a similar purpose as per the table below:
+| Old method name | New method name |
+| :---: | :---: |
+| ``operator[]`` | ``GetRefMember`` 
+| ``at`` | ``GetRefMember``
+
+Further-more, a static method is now added to aid getting pointers to ``CInstance`` objects from a GameMaker instance ID.
+The syntax for that is as follows:
+```cpp
+int32_t instance_id = 103'545; // Assume this is an ID found at runtime
+CInstance* object = CInstance::FromInstanceID(instance_id);
+```
+All of the newly added methods, together with their compatibility with [ISA](https://github.com/AurieFramework/YYToolkit/wiki/Guide:-Internal-structure-access), can be seen below:
+| Old method name | New method name | Requires ISA | const-compatible |
+| :---: | :---: | :---: | :---: |
+| ``GetMembers`` | ``GetMembers`` | ✅ | ❌
+| ``operator[]`` | ``GetMember``<br>``GetRefMember`` | ❌ | ✅
+| ``at`` | ``GetMember``<br>``GetRefMember`` | ❌ | ✅
+| N/A | ``GetMemberCount`` | ❌ | ✅
+| N/A | ``FromInstanceID`` | ❌ | N/A
