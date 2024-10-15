@@ -28,6 +28,9 @@ If you're looking to chat or for help regarding the tool, feel free to visit the
   - [GetInstanceObject](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetInstanceObject)
   - [InvokeWithObject](https://github.com/AurieFramework/YYToolkit/wiki/Next:-InvokeWithObject)
   - [GetVariableSlot](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetVariableSlot)
+  - [GetInstanceMemberCount](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetInstanceMemberCount)
+  - [CallGameScript](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CallGameScript)
+  - [CallGameScriptEx](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CallGameScriptEx)
 - ### Guides
   - [Hooking game functions](https://github.com/AurieFramework/YYToolkit/wiki/Guide:-Hooking-game-functions)
   - [Internal structure access](https://github.com/AurieFramework/YYToolkit/wiki/Guide:-Internal-structure-access)
