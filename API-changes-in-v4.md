@@ -1,6 +1,3 @@
-> [!CAUTION]
-> All of the content below is subject to change until v4.0.0 is merged into the ``stable`` branch.
-
 > [!NOTE]  
 > The following article assumes that your mod was made for YYToolkit v3.
 >
