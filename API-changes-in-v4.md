@@ -50,11 +50,11 @@ They can also be constructed from a ``std::map<std::string, RValue>``, where the
 
 Instead of using the runner interface, the syntax is as follows:
 ```cpp
-RValue value = {
-    { "real_value", 1.234 },
-    { "string_value", "test" },
-    { "array_value", { 1, "second element", 3.14 }} 
-};
+RValue value = std::map<std::string, RValue>({
+	{ "real_value", 1.23 },
+	{"string_value", "I am a string!"},
+	{"array_value", RValue({1, "second", 3})} // Arrays with mixed types have to be enclosed in "RValue()"
+});
 ```
 
 To retrieve values from a struct, you can either use the [GetInstanceMember](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetInstanceMember) function, the ``value["member_name"]`` syntax, or the new ``ToMap`` / ``ToRefMap`` functions.
