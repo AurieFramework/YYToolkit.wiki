@@ -30,7 +30,18 @@ The instance pointed to by the ``other`` keyword in GML. Unless you are calling 
 A vector of RValues, containing all the arguments to pass into the built-in function. The order of these arguments is the same as if calling the function from GML itself.
 
 ## Return Value
-On a successful call to a built-in function, the function returns ``AURIE_SUCCESS`` and writes the result of the built-in call into the ``Result`` buffer. If the function fails, it returns a matching error code. If the internal function lookup isn't available, the function returns ``AURIE_MODULE_INTERNAL_ERROR``. If the function referenced by the ``Name`` parameter does not exist, the function returns ``AURIE_OBJECT_NOT_FOUND``.
+| **Value** | **Description** |
+| --- | --- |
+| `AURIE_SUCCESS` | The function was called, and the result was written into the buffer. |
+| `AURIE_MODULE_INTERNAL_ERROR` | The internal function needed is unavailable. |
+| `AURIE_OBJECT_NOT_FOUND` | The function does not exist. |
+
+## Requirements
+
+| **Criterium** | **Value** |
+| --- | --- |
+| **Minimum YYTK Version** | 3.0.0 |
+| **Context** | Any |
 
 ## Remarks
-Unlike YYTK v2's [Legacy CallBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-CallBuiltin-routine) function, CallBuiltinEx **does not** implicitly use the global instance if both ``SelfInstance`` and ``OtherInstance`` are specified as ``nullptr``. To use the global instance, use the ``GetGlobalInstance`` function, or the [CallBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CallBuiltin) wrapper over CallBuiltinEx.
+Unlike YYTK v2's [Legacy CallBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-CallBuiltin-routine) function, `CallBuiltinEx` **does not** implicitly use the global instance if both ``SelfInstance`` and ``OtherInstance`` are specified as ``nullptr``. To use the global instance, use the ``GetGlobalInstance`` function, or the [CallBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CallBuiltin) wrapper over `CallBuiltinEx`.
