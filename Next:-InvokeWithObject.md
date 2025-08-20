@@ -30,3 +30,17 @@ The ``Self`` and ``Other`` parameters always point to the same instance.
 
 ## Return Value
 The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If an unsupported data type was passed in the ``Object`` parameter, the function returns ``AURIE_NOT_IMPLEMENTED``. If ``Object`` represents a string, and no instances of the object asset exist, the function returns ``AURIE_OBJECT_NOT_FOUND``.
+
+## Return Value
+| **Value** | **Description** |
+| --- | --- |
+| `AURIE_SUCCESS` | The operation completed successfully. |
+| `AURIE_NOT_IMPLEMENTED` | An invalid type was specified for ``Object``. |
+| `AURIE_OBJECT_NOT_FOUND` | No instances of the object exist. |
+
+## Requirements
+| **Criterium** | **Value** |
+| --- | --- |
+| **Minimum YYTK Version** | 3.2.1 |
+| **Context** | Engine-synchronous |
+
