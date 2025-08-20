@@ -48,6 +48,9 @@ If you're working with the C# API, you'll want the [AurieSharp Documentation](ht
 - [SetBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-SetBuiltin)
 - [InvokeWithObject](https://github.com/AurieFramework/YYToolkit/wiki/Next:-InvokeWithObject)
 - [GetVariableSlot](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetVariableSlot)
+### Guides
+- [Interacting with game objects](https://github.com/AurieFramework/YYToolkit/wiki/Guide:-Interacting-with-game-objects)
+
 </details>
 
 <details>
