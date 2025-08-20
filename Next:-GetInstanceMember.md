@@ -24,7 +24,24 @@ A pointer to an read-only buffer containing the name of the member which will be
 A reference to a pointer to an RValue. The RValue pointer retrieved from this routine may be invalidated at any time by the engine, and it is therefore not advised to hold onto pointers longer than absolutely necessary. The pointers retrieved by this routine point to not a copy, but the real variable, which means that access asynchronous from engine execution should be kept to a minimum. If the function fails, the address pointed-to by this variable is guaranteed to be preserved.
 
 ## Return Value
-The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If the internal runner function needed for accessing variables, the ``AURIE_MODULE_INTERNAL_ERROR`` status code is returned. If an invalid kind of RValue is specified, the function returns ``AURIE_INVALID_PARAMETER``.
+| **Value** | **Description** |
+| --- | --- |
+| `AURIE_SUCCESS` | The member was found, and the pointer to it was written into the buffer. |
+| `AURIE_INVALID_PARAMETER` | ``Instance`` is not an object. |
+| `AURIE_OBJECT_NOT_FOUND` | ``Instance`` does not contains the member variable. |
 
 ## Remarks
-This function may at first glance seem similar to using the ``variable_instance_get`` engine function on the given instance. The difference between ``GetInstanceMember`` and ``variable_instance_get`` is that ``GetInstanceMember`` retrieves a pointer to the actual ``RValue`` structure used by the instance object. This means that any modifications of this variable will be reflected in the instance's variable without the need for a writeback. When using the ``variable_instance_get`` engine function, the engine silently copies the variable, meaning your changes will not be reflected in the instance's variable unless they are written back via ``variable_instance_set``. Holding onto RValues returned by ``variable_instance_get`` is generally considered safe (though the contents of the variable, particularly the pointed-to objects, may still not be safe to access) while holding onto pointers-to-RValues returned by ``GetInstanceMember`` is considered unsafe.
+At first glance, this function may seem equivalent to ``variable_instance_get``, however there is a clear distinction between the two.
+- ``GetInstanceMember`` returns a **direct pointer to the variable inside the instance**.
+  - Any modifications made through this pointer are directly reflected in the instance variable as they happen.
+  - It is **unsafe** to hold onto pointers returned by ``GetInstanceMember``, as they get invalidated when the instance is destroyed.
+- ``variable_instance_get`` returns a **copy of the variable inside the instance**.
+  - You have to write back using ``variable_instance_set`` for your changes to be reflected in the game's object.
+  - It is **safe** to hold onto values returned by ``variable_instance_get``, as they don't get invalidated when the instance is destroyed.
+
+## Requirements
+
+| **Criterium** | **Value** |
+| --- | --- |
+| **Minimum YYTK Version** | 3.0.0 |
+| **Context** | Engine-synchronous |
