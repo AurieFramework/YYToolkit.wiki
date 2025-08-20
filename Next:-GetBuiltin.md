@@ -29,3 +29,18 @@ A buffer into which the value of the built-in variable will be written. The cont
 
 ## Return Value
 On success, the function returns ``AURIE_SUCCESS`` and writes the value of the built-in variable into the ``Value`` buffer. If the function fails, it returns a matching error code. If the internal variable lookup facilities aren't available, the function returns ``AURIE_MODULE_INTERNAL_ERROR``. If the variable referenced by the ``Name`` parameter does not exist, the function returns ``AURIE_OBJECT_NOT_FOUND``. If the variable can't be fetched (has no getter), the function returns ``AURIE_ACCESS_DENIED``.
+
+## Return Value
+| **Value** | **Description** |
+| --- | --- |
+| `AURIE_SUCCESS` | The value of the built-in variable was written into the buffer. |
+| `AURIE_MODULE_INTERNAL_ERROR` | The internal function needed is unavailable. |
+| `AURIE_ACCESS_DENIED` | The ``Name`` variable does not have a getter. |
+| `AURIE_OBJECT_NOT_FOUND` | The variable does not exist. |
+
+## Requirements
+| **Criterium** | **Value** |
+| --- | --- |
+| **Minimum YYTK Version** | 3.0.3 |
+| **Context** | Any if accessing a global, otherwise engine-synchronous |
+
