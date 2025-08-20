@@ -87,7 +87,7 @@ The number of arguments passed to the function.
 An optional pointer to the first element in an array of ``RValue*``, which are interpreted as arguments to the script. If the ``ArgumentCount`` parameter is set to 0, this pointer may be ``nullptr``.
 
 ## Return Value
-The function always returns the reference pased into the ``ReturnValue`` parameter.
+The function always returns the reference passed into the ``ReturnValue`` parameter.
 > [!CAUTION]
 > Returning anything other than ``ReturnValue`` from a hooked script function is undefined behavior.
 >
