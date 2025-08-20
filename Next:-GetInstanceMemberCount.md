@@ -17,9 +17,6 @@ A reference to a 32-bit integer, which receives the number of variables stored i
 The value stored in this variable prior to calling this function is guaranteed to remain unchanged if the function fails.
 
 ## Return Value
-The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If the internal runner function needed for enumerating instance members isn't available, the ``AURIE_UNAVAILABLE`` status code is returned. The function returns ``AURIE_INVALID_PARAMETER`` if the ``Object`` parameter contains an invalid type.
-
-## Return Value
 | **Value** | **Description** |
 | --- | --- |
 | `AURIE_SUCCESS` | The method succeeded, and the member count was written into the buffer. |
