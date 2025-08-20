@@ -21,9 +21,6 @@ A pointer to an 32-bit integer, which receives the index of the object being loo
 The value written to this buffer may not always be an array index, and may require further processing to turn it into one. Function indices less than 99 999 are reserved for built-in functions, while indices in the range from 100 000 up to 499 999 are reserved for scripts. Indices above or equal to 500 000 are inaccessible via YYToolkit and are reserved for extension functions.
 
 ## Return Value
-The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If the internal runner function needed for looking up named objects isn't available, the ``AURIE_MODULE_INTERNAL_ERROR`` status code is returned. The function returns ``AURIE_OBJECT_NOT_FOUND`` if the lookup failed.
-
-## Return Value
 | **Value** | **Description** |
 | --- | --- |
 | `AURIE_SUCCESS` | The named routine was found, and an index was written into the buffer. |
