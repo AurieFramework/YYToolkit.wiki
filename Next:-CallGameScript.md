@@ -22,3 +22,10 @@ A vector of arguments, with which the script will be invoked. The arguments are 
 
 ## Return Value
 The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. For more information, see the [CallGameScriptEx](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CallGameScriptEx) page.
+
+## Requirements
+
+| **Criterium** | **Value** |
+| --- | --- |
+| **Minimum YYTK Version** | 4.0.0 |
+| **Context** | Engine-synchronous |
