@@ -24,7 +24,11 @@ bool ExampleFunction(
 If the callback function returns true, the enumeration is stopped, and EnumInstanceMembers returns ``AURIE_SUCCESS``. If the callback returns false, enumeration continues. If at no point during enumeration the callback function returned true, the function returns ``AURIE_OBJECT_NOT_FOUND``. It is safe to provide a lambda, as the ``std::function`` wrapper is used. The callback function may modify the RValue pointed-to by the ``Value`` pointer, which will cause the respective member to change in the enumerated instance.
 
 ## Return Value
-The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If the internal runner function needed for accessing variables, the ``AURIE_MODULE_INTERNAL_ERROR`` status code is returned. If an invalid kind of RValue is specified, the function returns ``AURIE_INVALID_PARAMETER``. If at no point during enumeration the callback function returned true, the function returns ``AURIE_OBJECT_NOT_FOUND``.
+| **Value** | **Description** |
+| --- | --- |
+| `AURIE_SUCCESS` | The enumeration ended successfully. |
+| `AURIE_INVALID_PARAMETER` | ``Instance`` does not refer to an object. |
+| `AURIE_OBJECT_NOT_FOUND` | The enumeration function never returned true. |
 
 ## Remarks
 This function should be used with caution, given that some instances contain thousands of members (eg. the global instance), which means the callback function may be called hundreds or thousands of times per a single call to ``EnumInstanceMembers``. The time required to loop over all elements in the instance increases with at best with ``O(n)``, and at worst with ``O(n log(n))``.
