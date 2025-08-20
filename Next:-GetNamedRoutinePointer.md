@@ -20,7 +20,7 @@ A pointer to a pointer-sized buffer that receives the address of the looked-up o
 ## Return Value
 | **Value** | **Description** |
 | --- | --- |
-| `AURIE_SUCCESS` | The named routine was found, and an index was written into the buffer. |
+| `AURIE_SUCCESS` | The named routine was found, and the pointer was written into the buffer. |
 | `AURIE_MODULE_INTERNAL_ERROR` | The internal function needed is unavailable. |
 | `AURIE_OBJECT_NOT_FOUND` | The named routine does not exist. |
 | `AURIE_ACCESS_DENIED` | `FunctionName` refers to an extension function, or the script lookup function is not available. |
