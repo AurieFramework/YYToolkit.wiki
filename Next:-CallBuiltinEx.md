@@ -41,7 +41,7 @@ A vector of RValues, containing all the arguments to pass into the built-in func
 | **Criterium** | **Value** |
 | --- | --- |
 | **Minimum YYTK Version** | 3.0.0 |
-| **Context** | Any |
+| **Context** | Any if function takes and returns only primitive types (no objects, no arrays). Otherwise engine-synchronous. |
 
 ## Remarks
 Unlike YYTK v2's [Legacy CallBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Legacy:-CallBuiltin-routine) function, `CallBuiltinEx` **does not** implicitly use the global instance if both ``SelfInstance`` and ``OtherInstance`` are specified as ``nullptr``. To use the global instance, use the ``GetGlobalInstance`` function, or the [CallBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CallBuiltin) wrapper over `CallBuiltinEx`.
