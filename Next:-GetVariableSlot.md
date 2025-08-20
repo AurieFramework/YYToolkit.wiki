@@ -20,4 +20,13 @@ A pointer to a buffer that contains the name of the variable whose name will be 
 A reference to a 32-bit integer, into which the hash of ``VariableName`` will be written. If the function fails, the value in the buffer referenced by ``Hash`` isn't overwritten.
 
 ## Return Value
-The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If the internal runner function needed for hashing variable names isn't available, the ``AURIE_MODULE_INTERNAL_ERROR`` status code is returned.
+| **Value** | **Description** |
+| --- | --- |
+| `AURIE_SUCCESS` | The hash was computed successfully. |
+| `AURIE_MODULE_INTERNAL_ERROR` | The internal function needed is unavailable. |
+
+## Requirements
+| **Criterium** | **Value** |
+| --- | --- |
+| **Minimum YYTK Version** | 3.3.0 |
+| **Context** | Engine-synchronous |
