@@ -18,10 +18,6 @@ A pointer to the buffer containing the name of the object to look up. This param
 A pointer to a pointer-sized buffer that receives the address of the looked-up object. The object pointed-to by this variable is then dependant on the type of lookup used. As of version 3.0.1, the address written to the buffer can either be of a ``CScript`` object if a script was found matching the name being looked up, or a ``TRoutine`` if a built-in GameMaker function was found matching the name. The original contents of the buffer are guaranteed to be preserved if the function fails.
 
 ## Return Value
-The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If the internal runner functions needed for the lookup aren't available, the ``AURIE_MODULE_INTERNAL_ERROR`` status code is returned. If an extension function matches the name, the ``AURIE_ACCESS_DENIED`` error code is returned. This error code may also be returned if the function required for getting ``CScript`` pointers isn't available. The function returns ``AURIE_OBJECT_NOT_FOUND`` if the lookup failed.
-
-
-## Return Value
 | **Value** | **Description** |
 | --- | --- |
 | `AURIE_SUCCESS` | The named routine was found, and an index was written into the buffer. |
