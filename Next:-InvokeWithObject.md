@@ -29,9 +29,6 @@ The ``Self`` and ``Other`` parameters always point to the same instance.
 > For calling built-in functions in the current context, use [CallBuiltinEx](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CallBuiltinEx) and specify the ``Self`` and ``Other`` parameters yourself.
 
 ## Return Value
-The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If an unsupported data type was passed in the ``Object`` parameter, the function returns ``AURIE_NOT_IMPLEMENTED``. If ``Object`` represents a string, and no instances of the object asset exist, the function returns ``AURIE_OBJECT_NOT_FOUND``.
-
-## Return Value
 | **Value** | **Description** |
 | --- | --- |
 | `AURIE_SUCCESS` | The operation completed successfully. |
