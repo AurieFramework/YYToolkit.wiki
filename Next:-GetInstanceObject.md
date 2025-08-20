@@ -16,4 +16,14 @@ The ID of a currently active instance. This ID can be found in either the ``inst
 A reference to a pointer-sized buffer, into which the pointer to the instance is written. This pointer is guaranteed to remain valid until the instance is destroyed. If the function fails, the contents of this buffer are guaranteed to remain unchanged. 
 
 ## Return Value
-The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If the information needed for looking up the current room isn't available, the function returns ``AURIE_MODULE_INTERNAL_ERROR``. If the ``InstanceID`` doesn't match any active instances in the current room, the function returns ``AURIE_OBJECT_NOT_FOUND``.
+| **Value** | **Description** |
+| --- | --- |
+| `AURIE_SUCCESS` | The instance was found, and the pointer to it was written into the buffer. |
+| `AURIE_MODULE_INTERNAL_ERROR` | The internal function needed is unavailable. |
+| `AURIE_OBJECT_NOT_FOUND` | The instance does not exist. |
+
+## Requirements
+| **Criterium** | **Value** |
+| --- | --- |
+| **Minimum YYTK Version** | 3.1.3 |
+| **Context** | Engine-synchronous |
