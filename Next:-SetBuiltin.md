@@ -28,4 +28,15 @@ An optional array index to use when accessing built-in arrays (like ``argument``
 A buffer whose value will be copied into the built-in variable. The contents of this buffer are guaranteed to remain unchanged.
 
 ## Return Value
-On success, the function returns ``AURIE_SUCCESS`` and copies the contents of the ``Value`` buffer into the target built-in variable. If the function fails, it returns a matching error code. If the internal variable lookup facilities aren't available, the function returns ``AURIE_MODULE_INTERNAL_ERROR``. If the variable referenced by the ``Name`` parameter does not exist, the function returns ``AURIE_OBJECT_NOT_FOUND``. If the variable can't be set (has no setter), the function returns ``AURIE_ACCESS_DENIED``.
+| **Value** | **Description** |
+| --- | --- |
+| `AURIE_SUCCESS` | The built-in variable was written to successfully. |
+| `AURIE_MODULE_INTERNAL_ERROR` | The internal function needed is unavailable. |
+| `AURIE_OBJECT_NOT_FOUND` | The target variable does not exist. |
+| `AURIE_ACCESS_DENIED` | The target variable has no setter. |
+
+## Requirements
+| **Criterium** | **Value** |
+| --- | --- |
+| **Minimum YYTK Version** | 3.0.3 |
+| **Context** | Any if accessing a global, otherwise engine-synchronous |
