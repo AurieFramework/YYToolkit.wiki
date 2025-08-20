@@ -32,3 +32,10 @@ If the callback function returns true, the enumeration is stopped, and EnumInsta
 
 ## Remarks
 This function should be used with caution, given that some instances contain thousands of members (eg. the global instance), which means the callback function may be called hundreds or thousands of times per a single call to ``EnumInstanceMembers``. The time required to loop over all elements in the instance increases with at best with ``O(n)``, and at worst with ``O(n log(n))``.
+
+## Requirements
+| **Criterium** | **Value** |
+| --- | --- |
+| **Minimum YYTK Version** | 3.0.0 |
+| **Context** | Engine-synchronous |
+
