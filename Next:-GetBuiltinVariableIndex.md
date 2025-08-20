@@ -25,4 +25,14 @@ To access built-in variables via this index, use the [GetBuiltinVariableInformat
 > Accessing built-ins via an index is not faster than using [GetBuiltin](https://github.com/AurieFramework/YYToolkit/wiki/Next:-GetBuiltin), due to YYTK's caching system. 
 
 ## Return Value
-On success, the function returns ``AURIE_SUCCESS`` and writes the array index of the built-in variable into the ``Index`` buffer. If the function fails, it returns a matching error code. If the internal variable lookup facilities aren't available, the function returns ``AURIE_MODULE_INTERNAL_ERROR``. If the function referenced by the ``Name`` parameter does not exist, the function returns ``AURIE_OBJECT_NOT_FOUND``.
+| **Value** | **Description** |
+| --- | --- |
+| `AURIE_SUCCESS` | The built-in was found, and its index was written into the buffer. |
+| `AURIE_MODULE_INTERNAL_ERROR` | The internal function needed is unavailable. |
+| `AURIE_OBJECT_NOT_FOUND` | The function ``Name`` does not exist. |
+
+## Requirements
+| **Criterium** | **Value** |
+| --- | --- |
+| **Minimum YYTK Version** | 3.0.3 |
+| **Context** | Any |
