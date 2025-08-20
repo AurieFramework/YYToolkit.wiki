@@ -28,9 +28,6 @@ An optional array index to use when accessing a built-in arrays (like ``argument
 A buffer into which the value of the built-in variable will be written. The contents of this buffer are guaranteed to remain unchanged if the function fails.
 
 ## Return Value
-On success, the function returns ``AURIE_SUCCESS`` and writes the value of the built-in variable into the ``Value`` buffer. If the function fails, it returns a matching error code. If the internal variable lookup facilities aren't available, the function returns ``AURIE_MODULE_INTERNAL_ERROR``. If the variable referenced by the ``Name`` parameter does not exist, the function returns ``AURIE_OBJECT_NOT_FOUND``. If the variable can't be fetched (has no getter), the function returns ``AURIE_ACCESS_DENIED``.
-
-## Return Value
 | **Value** | **Description** |
 | --- | --- |
 | `AURIE_SUCCESS` | The value of the built-in variable was written into the buffer. |
