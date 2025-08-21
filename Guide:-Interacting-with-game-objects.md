@@ -14,7 +14,7 @@ AurieStatus last_status = AURIE_SUCCESS;
 RValue* my_struct = nullptr;
 
 // Access self.my_struct
-module_interface->GetInstanceMember(
+last_status = module_interface->GetInstanceMember(
     self,
     "my_struct",
     my_struct
@@ -24,7 +24,7 @@ if (!AurieSuccess(last_status)) { /* ... */ }
 
 // Access my_struct.nested_struct
 RValue* nested_struct = nullptr;
-module_interface->GetInstanceMember(
+last_status = module_interface->GetInstanceMember(
     *my_struct,
     "nested_struct",
     nested_struct
@@ -34,7 +34,7 @@ if (!AurieSuccess(last_status)) { /* ... */ }
 
 // Access nested_struct.item_value
 RValue* item_value = nullptr;
-module_interface->GetInstanceMember(
+last_status = module_interface->GetInstanceMember(
     *nested_struct,
     "item_value",
     item_value
