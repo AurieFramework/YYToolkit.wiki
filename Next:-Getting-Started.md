@@ -43,8 +43,11 @@ This option is best-suited for the casual modder that prefers ease-of-use and sa
 
 ## Creating native mods
 - TODO
+
 ## Creating managed mods
-- TODO
+Similarly to native mods, managed mods utilize Visual Studio as a build environment. The C# build environment must be installed via Visual Studio's installer.
+
+Once you've set up Visual Studio, see the [Creating your first mod](https://github.com/AurieFramework/AurieSharp/wiki/Creating-a-mod) page on the AurieSharp wiki.
 
 # Debugging mods
 When making YYToolkit mods, the debugger is your best friend. In both native and managed mods, it can be used to inspect the game's state. The debugger also catches any exceptions before they crash your program, as you can step through problematic code and inspect the local state line-by-line.
