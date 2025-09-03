@@ -8,6 +8,7 @@ For more general functions, please refer to the [Aurie Documentation](https://ex
 If you're working with the C# API, you'll want the [AurieSharp Documentation](https://example.com)
 
 ## Getting started
+- [Project Architecture](https://github.com/AurieFramework/YYToolkit/wiki/Next:-Understanding-the-Aurie-ecosystem)
 - [Installing YYToolkit](https://github.com/AurieFramework/YYToolkit/wiki/Next:-Getting-Started#installing-yytoolkit-on-windows-using-aurie-manager)
 - [Creating YYToolkit mods with C++](https://github.com/AurieFramework/YYToolkit/wiki/Next:-Getting-Started#creating-native-mods)
 - [Creating YYToolkit mods with C# (AurieSharp)](https://github.com/AurieFramework/YYToolkit/wiki/Next:-Getting-Started#creating-managed-mods)
