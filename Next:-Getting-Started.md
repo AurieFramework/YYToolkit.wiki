@@ -1,10 +1,10 @@
 # Installing YYToolkit on Windows using Aurie Manager 
-[Aurie Manager](https://github.com/AurieFramework/Aurie/releases/latest) handles setup automatically - just follow the steps in the upcoming video tutorial.  
+[Aurie Manager](https://github.com/AurieFramework/Aurie/releases/) handles setup automatically - just follow the steps in the upcoming video tutorial.  
 
 TODO, will have a video link.
 
 # Installing YYToolkit manually
-Manual installation is intended for power-users and people that can't run [Aurie Manager](https://github.com/AurieFramework/Aurie/releases/latest).<br/>
+Manual installation is intended for power-users and people that can't run [Aurie Manager](https://github.com/AurieFramework/Aurie/releases/).<br/>
 It allows finer control over Aurie's installation, and doesn't require the .NET runtime.
 
 1) Create the following folder structure in your game directory:
@@ -14,9 +14,9 @@ It allows finer control over Aurie's installation, and doesn't require the .NET 
     ├─── Aurie
     └─── Native
 ```
-2) Place [AurieCore.dll](https://github.com/AurieFramework/Aurie/releases/latest) in the ``Native`` folder.
-3) Place [YYToolkit.dll](https://github.com/AurieFramework/YYToolkit/releases/latest) in the ``Aurie`` folder.
-4) Patch the game using [AuriePatcher](https://github.com/AurieFramework/Aurie/releases/latest) as outlined below:
+2) Place [AurieCore.dll](https://github.com/AurieFramework/Aurie/releases/) in the ``Native`` folder.
+3) Place [YYToolkit.dll](https://github.com/AurieFramework/YYToolkit/releases/) in the ``Aurie`` folder.
+4) Patch the game using [AuriePatcher](https://github.com/AurieFramework/Aurie/releases/) as outlined below:
 ```
 > AuriePatcher.exe "C:\path\to\game\executable.exe" "C:\path\to\game\mods\Native\AurieCore.dll" install
 
@@ -49,7 +49,7 @@ For an easy walkthrough on how to set everything up for YYTK v5, see the [offici
 ### Creating the project manually
 If watching videos isn't your thing, the major steps are highlighted below:
 
-1) Download and install the [AurieProjectVSIX.vsix](https://github.com/AurieFramework/Aurie/releases/latest) file.
+1) Download and install the [AurieProjectVSIX.vsix](https://github.com/AurieFramework/Aurie/releases/) file.
 2) Create a new project using the **Aurie Framework Project** template.
 3) Inside ``include/Aurie``, open the ``shared.hpp`` file. Replace all its contents with the up-to-date [Aurie shared headers](https://github.com/AurieFramework/Aurie/blob/master/Aurie/source/framework/shared.hpp).
 4) Inside ``include``, create two directories: ``YYToolkit`` and ``FunctionWrapper``. These will store the YYTK shared headers and their dependencies.
