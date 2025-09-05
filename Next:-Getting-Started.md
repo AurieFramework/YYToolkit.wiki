@@ -18,13 +18,14 @@ It allows finer control over Aurie's installation, and doesn't require the .NET 
 3) Place [YYToolkit.dll](https://github.com/AurieFramework/YYToolkit/releases/latest) in the ``Aurie`` folder.
 4) Patch the game using [AuriePatcher](https://github.com/AurieFramework/Aurie/releases/latest) as outlined below:
 ```
-C:\> AuriePatcher.exe "C:\path\to\game\executable.exe" "C:\path\to\game\mods\Native\AurieCore.dll" install
+> AuriePatcher.exe "C:\path\to\game\executable.exe" "C:\path\to\game\mods\Native\AurieCore.dll" install
+
 Using executable: "C:\path\to\game\executable.exe"
 Using native DLL path: "C:\path\to\game\mods\Native\AurieCore.dll"
 File mapped to 0x000002805FC20040 => size 0x27B0A00
 .aurie section at 000002805FC20380
 g_OldOEP stored at 00000280623CA5D8, contains value 0x1A83F84.
-Done!
+Filed saved successfully. Done.
 ```
 > [!NOTE]
 > While AuriePatcher may require some tinkering to get running on Linux (using Wine), the patched executable should work out of the box.<br/>
@@ -35,14 +36,31 @@ YYToolkit mods can be divided into two categories: **native mods** and **managed
 
 **Native mods are made in C++.**<br/>
 They have full control over the game runtime, but are more difficult to make, as they require an understanding of how the GameMaker engine operates. Their access to the engine, renderer, and other loaded mods is unrestricted. Any bug in a native mod will crash the game without an option for graceful recovery.</br>
-This option is best-suited for power-users that need raw speed and low-level access without any hand-holding.
+**This option is best-suited for power-users that need raw speed and low-level access without any hand-holding.**
 
 **Managed mods are made in C#.**<br/>
 They are restricted to known-safe APIs which actively prevent any misuse of engine structures. They have been explicitely structured to make modding with YYToolkit as easy as possible while not excessively limiting functionality. Bugs in managed mods can be handled gracefully using [exceptions](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/exception-handling-statements) thrown by the underlying abstraction layer.<br/>
-This option is best-suited for the casual modder that prefers ease-of-use and safety over pure control.
+**This option is best-suited for the casual modder that prefers ease-of-use and safety over pure control.**
 
 ## Creating native mods
-- TODO
+Native mods are the core of YYToolkit. They have direct access to the interface documented on [the YYToolkit wiki](https://github.com/AurieFramework/YYToolkit/wiki). 
+For an easy walkthrough on how to set everything up for YYTK v5, see the [official video guide](https://example.com).
+
+### Creating the project manually
+If watching videos isn't your thing, the major steps are highlighted below:
+
+1) Download and install the [AurieProjectVSIX.vsix](https://github.com/AurieFramework/Aurie/releases/latest) file.
+2) Create a new project using the **Aurie Framework Project** template.
+3) Inside ``include/Aurie``, open the ``shared.hpp`` file. Replace all its contents with the up-to-date [Aurie shared headers](https://github.com/AurieFramework/Aurie/blob/master/Aurie/source/framework/shared.hpp).
+4) Inside ``include``, create two directories: ``YYToolkit`` and ``FunctionWrapper``. These will store the YYTK shared headers and their dependencies.
+5) Copy all files from [YYTK's shared headers](https://github.com/AurieFramework/YYToolkit/tree/stable/YYToolkit/source/YYTK/Shared) into the ``YYToolkit`` folder. If the files don't appear in Visual Studio, **refresh the solution explorer file view**.
+6) Copy all files from [YYTK's FunctionWrapper](https://github.com/AurieFramework/YYToolkit/tree/stable/YYToolkit/include/FunctionWrapper) into the ``FunctionWrapper`` folder. If the files don't appear in Visual Studio, **refresh the solution explorer file view**.
+7) Inside the solution explorer, **right-click** on the ``include`` folder, and select **Include in project**.
+
+### Interacting with YYToolkit
+By default, the *Aurie Framework Project* template does not detect any additional modules' headers being installed. To access YYToolkit's headers, remove the ``#include <Aurie/shared.hpp>`` line in ``ModuleMain.cpp``, and replace it with ``#include <YYToolkit/YYTK_Shared.hpp>``.
+
+To access YYToolkit's interface, use the ``YYTK::GetInterface()`` function. This function may return ``nullptr`` if the YYToolkit core module is not loaded. 
 
 ## Creating managed mods
 Similarly to native mods, managed mods utilize Visual Studio as a build environment. The C# build environment must be installed via Visual Studio's installer.
