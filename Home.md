@@ -4,8 +4,8 @@ Welcome to the **YYToolkit Wiki** - your complete reference for working with YYT
 Inside, you’ll find both an API reference and step-by-step guides to help you get started.<br/>
 This documentation focuses on **YYToolkit-specific functionality** - features that depend on the GameMaker engine.
 
-For more general functions, please refer to the [Aurie Documentation](https://example.com/).<br/>
-If you're working with the C# API, you'll want the [AurieSharp Documentation](https://example.com)
+For more general functions, please refer to the [Aurie Documentation](https://github.com/AurieFramework/Aurie/wiki).<br/>
+If you're working with the C# API, you'll want the [AurieSharp Documentation](https://github.com/AurieFramework/AurieSharp/wiki).
 
 ## Getting started
 - [Project Architecture](https://github.com/AurieFramework/YYToolkit/wiki/Next:-Understanding-the-Aurie-ecosystem)
