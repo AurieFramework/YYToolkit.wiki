@@ -18,3 +18,9 @@ A vector of RValues, containing all the arguments to pass into the built-in func
 
 ## Return Value
 The function does not offer a way of reliably identifying error conditions. On error, the function returns an ``unset`` RValue. An ``unset`` RValue may be returned either by a function that returns ``N/A`` (as per GameMaker documentation). On success, the function returns an engine-allocated RValue. For proper error handling, see the [CallBuiltinEx](https://github.com/AurieFramework/YYToolkit/wiki/Next:-CallBuiltinEx) function.
+
+## Requirements
+| **Criterium** | **Value** |
+| --- | --- |
+| **Minimum YYTK Version** | 3.0.0 |
+| **Context** | Any |
