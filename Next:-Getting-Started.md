@@ -1,10 +1,16 @@
-# Installing YYToolkit on Windows using Aurie Manager 
-[Aurie Manager](https://github.com/AurieFramework/Aurie/releases/) handles setup automatically - just follow the steps in the upcoming video tutorial.  
+# Installing YYToolkit on Windows using Aurie Installer
+Starting with Aurie v2.0.0, YYToolkit can be automatically installed alongside Aurie through the [Aurie Installer](https://github.com/AurieFramework/Aurie/releases/latest).
 
-TODO, will have a video link.
+To download Aurie Installer, locate the **Assets** section of the release, and select ``AurieInstaller.exe``.
+
+Once downloaded, run the application and follow the on-screen instructions.
+
+> [!NOTE]
+> .NET Desktop Runtime 10 is required to run Aurie Installer. You can download it from Microsoft [here](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).<br/>
+> Make sure to select the ``.NET Desktop Runtime`` **x64** installer.
 
 # Installing YYToolkit manually
-Manual installation is intended for power-users and people that can't run [Aurie Manager](https://github.com/AurieFramework/Aurie/releases/).<br/>
+Manual installation is intended for power-users and people that can't run [Aurie Installer](https://github.com/AurieFramework/Aurie/releases/).<br/>
 It allows finer control over Aurie's installation, and doesn't require the .NET runtime.
 
 1) Create the following folder structure in your game directory:
